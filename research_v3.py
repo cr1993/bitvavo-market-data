@@ -3,6 +3,7 @@ No order endpoints, credentials, real funds, or live trading advice.
 """
 import argparse
 import json
+import hashlib
 import math
 import statistics
 import time
@@ -136,7 +137,7 @@ def historical(rows,feat,start,end,rule,friction):
                 r=data[m].get(t)
                 if r is None: missed+=1; break
                 p=plan(m,f,r[1],friction,t)
-                if p: s['position']=p; break
+                if p and not breach(s,s['balance']-p['risk_eur']): s['position']=p; break
         p=s['position']
         if not p: continue
         r=data[p['market']].get(t)
@@ -222,11 +223,11 @@ def paper_step(s,get,clock=now):
             if qt-cutoff>MAX_ENTRY_DELAY: report['action']='signal_expired'; break
             ask=book_vwap(b,'asks',STAKE); bestbid=max(float(p) for p,q in b['bids'])
             p=plan(m,f,ask,PAPER_FRICTION,qt,bestbid)
-            if not p: continue
+            if not p or breach(s,s['balance']-p['risk_eur']): continue
             bid=book_vwap(b,'bids',p['q'])
             if bid<=p['stop'] or (ask-bid)/ask>.003: continue
             s['position']=p; mark(s,equity(s,bid,PAPER_FRICTION))
-            report.update({'action':'paper_entry','market':m,'quote_utc':iso(qt),'ask_vwap':ask,'bid_vwap':bid})
+            report.update({'action':'paper_entry','market':m,'quote_utc':iso(qt),'ask_vwap':ask,'bid_vwap':bid,'marked_equity':equity(s,bid,PAPER_FRICTION)})
             break
         except Exception as e: report['errors'][m]=str(e); break
     return report
@@ -236,16 +237,22 @@ def save(path,obj):
     tmp.write_text(json.dumps(obj,indent=2,allow_nan=False),encoding='utf-8'); tmp.replace(path)
 
 def paper(path,report_path,get):
-    # Missing file on first deployment only. A malformed state fails closed; never resets.
-    if path.exists():
-        s=json.loads(path.read_text(encoding='utf-8'))
-        if s['version']!=VERSION or s['rule']!=PAPER_RULE: raise ValueError('state version mismatch')
-    else:
-        s=new_state(); s['started_utc']=iso(now()); s['monitoring_gaps']=0
+    # State is initialized explicitly at deployment. Missing/corrupt state never resets.
+    s=json.loads(path.read_text(encoding='utf-8'))
+    if s['version']!=VERSION or s['rule']!=PAPER_RULE: raise ValueError('state version mismatch')
+    digest=hashlib.sha256()
+    for module in ('research_v3.py','research_v2.py','backtest.py','collect.py'):
+        digest.update(module.encode()); digest.update(Path(module).read_bytes())
+    fingerprint=digest.hexdigest()
+    if s.get('started_utc') is None:
+        if s['ledger'] or s['position'] or s['balance']!=100.: raise ValueError('invalid initial state')
+        s['started_utc']=iso(now()); s['fingerprint']=fingerprint
+    elif s.get('fingerprint')!=fingerprint:
+        raise ValueError('frozen strategy/dependency changed; preserve state and start a separately versioned experiment')
     result=paper_step(s,get)
     s['last_report']=result
     save(path,s)
-    report={'status':'paper_only','version':VERSION,'started_utc':s['started_utc'],'last_check':result,
+    report={'status':'paper_only','version':VERSION,'started_utc':s['started_utc'],'fingerprint':s['fingerprint'],'last_check':result,
             'metrics_realized':metrics(s),'position':s['position'],'monitoring_gaps':s['monitoring_gaps'],
             'limitations':['Virtual money only. Hourly sampled quotes, not continuous stops; missed checks can exceed 1 EUR risk. No retroactive fills. Observed book is not guaranteed executable; additional 0.3% friction each side plus 0.25% fee. No taxes. No empirical edge established.']}
     save(report_path,report)
