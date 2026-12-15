@@ -8,6 +8,16 @@
   "halted": false,
   "invalid": false,
   "ledger": [],
-  "started_utc": null,
-  "monitoring_gaps": 0
+  "started_utc": "2026-12-15T22:45:01.031000+00:00",
+  "monitoring_gaps": 0,
+  "fingerprint": "f50cbd6597ce94a8ab1da2347982d8781d71d1b9d7c0be397b4e1f3d24b12158",
+  "last_check_ms": 1797374701031,
+  "last_report": {
+    "checked_utc": "2026-12-15T22:45:01.031000+00:00",
+    "rule": "momentum_hourly",
+    "action": "no_new_fresh_signal",
+    "errors": {},
+    "candidate_count": 0,
+    "gap_hours": null
+  }
 }
