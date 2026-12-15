@@ -1,0 +1,52 @@
+name: V3 research and prospective paper trading
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '12 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'research_v3.py'
+      - '.github/workflows/research_v3.yml'
+permissions:
+  contents: write
+concurrency:
+  group: bitvavo-market-data
+  cancel-in-progress: false
+jobs:
+  experiment:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install websocket-client==1.9.0
+      - name: Validate code
+        run: python research_v3.py test
+      - name: Initialize or advance virtual portfolio
+        run: python research_v3.py paper
+      - name: Publish prospective state
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add paper_v3_state.json paper_v3_latest.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Record prospective virtual portfolio check'
+            git push
+          fi
+      - name: Run exploratory historical comparison
+        if: github.event_name != 'schedule'
+        run: python research_v3.py research --days 730
+      - name: Publish exploratory results
+        if: github.event_name != 'schedule'
+        run: |
+          git add research_v3.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish exploratory hourly research'
+            git push
+          fi
