@@ -69,6 +69,10 @@ def audit(history,now):
         try:
             t=dt(s['last_check_ms'])
             if t>end: continue
+            r=s['last_report']
+            observed= max(t,parse(r['quote_utc'])) if r.get('quote_utc') else t
+            if observed>end: continue
+            if observed-t>timedelta(minutes=30): raise ValueError('check exceeded observation window')
             if t<START or parse(s['started_utc'])!=START: raise ValueError('start mismatch')
             if s['fingerprint']!=FINGERPRINT or s['version']!=VERSION or s['rule']!=RULE: raise ValueError('model changed')
             if last_t is not None and t<=last_t: raise ValueError('nonincreasing check timestamp')
@@ -82,7 +86,7 @@ def audit(history,now):
             if prev is not None and (s['dd']<prev['dd'] or s['peak']<prev['peak']): raise ValueError('drawdown or peak reset')
             for x in l:
                 entry=dt(x['entry_ms']); exit=dt(x['exit_ms'])
-                if not START<=entry<=exit<=t: raise ValueError('invalid trade timestamp')
+                if not START<=entry<=exit<=observed: raise ValueError('invalid trade timestamp')
                 if num(x['risk_eur'])>1.000001: raise ValueError('planned loss exceeds limit')
             r=s['last_report']
             if abs((parse(r['checked_utc'])-t).total_seconds())>.001: raise ValueError('report time mismatch')
@@ -123,6 +127,7 @@ def audit(history,now):
         'at_least_50_closed_trades':len(ledger)>=MIN_TRADES,
         'usable_hourly_coverage_at_least_95pct':coverage is not None and coverage>=MIN_COVERAGE,
         'integrity_ok':not errors and latest is not None,
+        'final_observation_within_two_hours':finished and last_t is not None and END-last_t<=timedelta(hours=2),
         'no_open_position_at_review':latest is not None and latest['position'] is None,
         'not_halted_or_invalid':latest is not None and not latest['halted'] and not latest['invalid'],
         'drawdown_below_10_eur':latest is not None and latest['dd']<MAX_DD,
@@ -190,6 +195,14 @@ class Tests(unittest.TestCase):
         r=audit([('a',a),('b',b)],t+timedelta(hours=1))
         self.assertEqual(r['checks']['expected_completed_hour_slots'],1)
         self.assertEqual(r['checks']['usable_coverage'],1)
+    def test_exit_after_check_start(self):
+        a=self.initial(); t=START.replace(minute=0,second=0,microsecond=0)+timedelta(hours=1,minutes=12)
+        q=t+timedelta(seconds=30)
+        b={**a,'last_check_ms':int(t.timestamp()*1000),'balance':99.5,'dd':.5,
+           'ledger':[{'entry_ms':int(START.timestamp()*1000),'exit_ms':int(q.timestamp()*1000),'risk_eur':.5,'pnl':-.5}],
+           'last_report':{'checked_utc':t.isoformat(),'quote_utc':q.isoformat(),'action':'sampled_stop','bid_vwap':100}}
+        r=audit([('a',a),('b',b)],q+timedelta(minutes=1))
+        self.assertTrue(r['gates']['integrity_ok']); self.assertEqual(r['metrics']['closed_trades'],1)
     def test_no_early_approval(self):
         r=audit([('a',self.initial())],START+timedelta(days=180))
         self.assertEqual(r['one_sided_95pct_block_bootstrap_lower_eur'],{})
