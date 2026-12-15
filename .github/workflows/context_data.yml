@@ -1,0 +1,40 @@
+name: External market context
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '52 */4 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'context_data.py'
+      - '.github/workflows/context_data.yml'
+permissions:
+  contents: write
+concurrency:
+  group: bitvavo-market-data
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate data parsers
+        run: python context_data.py --test
+      - name: Collect external public data
+        run: python context_data.py
+      - name: Publish latest and archive observation
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add context_latest.json context_history/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Record external public market context'
+            git push
+          fi
