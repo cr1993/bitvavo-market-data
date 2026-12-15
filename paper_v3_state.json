@@ -1,0 +1,13 @@
+{
+  "version": "v3.0-frozen",
+  "rule": "momentum_hourly",
+  "balance": 100,
+  "peak": 100,
+  "dd": 0,
+  "position": null,
+  "halted": false,
+  "invalid": false,
+  "ledger": [],
+  "started_utc": null,
+  "monitoring_gaps": 0
+}
