@@ -40,8 +40,8 @@ LIMITATIONS=[
     'Hyperliquid funding and open interest represent one derivatives venue; no market-wide liquidation data. Derivatives are observation only.',
     'Hyperliquid asset context lacks a server observation timestamp; retrieval time is not exchange time.',
     'CoinPaprika free plan may omit circulating supply; null is unknown, not zero. Total or maximum supply cannot establish vesting dates.',
-    'RSS headlines are notices, not a forward economic calendar or complete crypto news coverage. Verify primary articles and official calendars.',
-    'No automatic unlock calendar, exchange netflows, wallet concentration, liquidation totals or confirmed project event feed. Check separately before an entry.',
+    'RSS headlines are notices, not a forward economic calendar or complete crypto news coverage. Project event leads are unverified aggregator records. Verify primary articles and official calendars.',
+    'No automatic unlock calendar, exchange netflows, wallet concentration, liquidation totals or independently confirmed project event feed. Check separately before an entry.',
     'No historical point-in-time validation of these features. Do not change the frozen V3 paper strategy or treat missing data as favorable.'
 ]
 def utcnow(): return datetime.now(UTC)
@@ -151,6 +151,32 @@ def token_context(get,now):
         except Exception as e: errors[symbol]=str(e)[:250]
     if not values: raise ValueError('all token requests failed: '+str(errors)[:400])
     return {'assets':values,'errors':errors,'note':'No unlock dates inferred from supply.'}
+def project_events(get,now):
+    # Aggregator leads only; no claim that an event is confirmed or list exhaustive.
+    values={}; errors={}
+    for symbol,(cid,_) in ASSETS.items():
+        url=PAPRIKA+'/coins/'+cid+'/events'
+        try:
+            raw=get(url)
+            if not isinstance(raw,list): raise ValueError('invalid event list')
+            leads=[]; rejected=0
+            for event in raw:
+                try:
+                    ts=date_value(event['date'])
+                    if not now-timedelta(days=3)<=ts<=now+timedelta(days=30): continue
+                    title=event['name']
+                    link=event.get('link','')
+                    u=urllib.parse.urlparse(link)
+                    if not title or u.scheme not in ('http','https') or not u.hostname: raise ValueError('missing source link')
+                    leads.append({'event_date_utc':iso(ts),'title':title[:250],'source_link':link,
+                                  'verification':'unverified_aggregator_lead'})
+                except Exception: rejected+=1
+            leads.sort(key=lambda i:i['event_date_utc'])
+            values[symbol]={'source':url,'coin_id':cid,'events':leads[:15],'rejected_items':rejected,
+                           'coverage':'unknown; empty list does not prove absence'}
+        except Exception as e: errors[symbol]=str(e)[:250]
+    if not values: raise ValueError('all project event requests failed: '+str(errors)[:400])
+    return {'assets':values,'errors':errors,'note':'Verify each source link against the original project; event date may be approximate.'}
 def tag_name(t): return t.rsplit('}',1)[-1]
 def rss_context(get,now,name,url):
     root=ET.fromstring(get(url,xml=True))
@@ -186,6 +212,7 @@ def collect(get=fetch,clock=utcnow):
           'stablecoins':lambda n:stable_context(get,n),
           'derivatives':lambda n:derivative_context(get,n),
           'tokenomics':lambda n:token_context(get,n),
+          'project_event_leads':lambda n:project_events(get,n),
           **{k:(lambda n,k=k,v=v:rss_context(get,n,k,v)) for k,v in FEEDS.items()}}
     def run(name,fn):
         t=clock()
@@ -249,6 +276,12 @@ class Tests(unittest.TestCase):
         xml=b'<rss><channel><item><title>Release</title><link>https://www.federalreserve.gov/news.htm</link><pubDate>Sat, 10 Jan 2026 10:00:00 GMT</pubDate></item><item><title>Bad</title><link>https://other.example/x</link><pubDate>Sat, 10 Jan 2026 10:00:00 GMT</pubDate></item></channel></rss>'
         x=rss_context(lambda *a,**k:xml,self.t,'fed_monetary',FEEDS['fed_monetary'])
         self.assertEqual(len(x['items']),1); self.assertEqual(x['rejected_items'],1)
+    def test_empty_event_list_is_unknown(self):
+        def fake(url):
+            if 'btc-bitcoin' not in url: raise ValueError('missing')
+            return []
+        r=project_events(fake,self.t)['assets']['BTC']
+        self.assertEqual(r['events'],[]); self.assertIn('unknown',r['coverage'])
     def test_total_outage(self):
         def fail(*a,**k): raise OSError('offline')
         x=collect(fail,lambda:self.t)
