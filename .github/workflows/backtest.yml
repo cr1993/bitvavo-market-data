@@ -5,6 +5,7 @@ permissions:
   contents: write
 concurrency:
   group: bitvavo-market-data
+  queue: max
   cancel-in-progress: false
 jobs:
   research:
@@ -12,6 +13,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
