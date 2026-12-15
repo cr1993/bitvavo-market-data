@@ -1,0 +1,4942 @@
+{
+  "status": "experimental_only",
+  "generated_utc": "2026-12-15T21:55:06.545841+00:00",
+  "start_ms": 1734220800000,
+  "end_ms": 1797292800000,
+  "coverage": {
+    "BTC-EUR": {
+      "candles": 4379,
+      "expected": 4380,
+      "first": 1734220800000,
+      "last": 1797278400000
+    },
+    "ETH-EUR": {
+      "candles": 4379,
+      "expected": 4380,
+      "first": 1734220800000,
+      "last": 1797278400000
+    },
+    "SOL-EUR": {
+      "candles": 4379,
+      "expected": 4380,
+      "first": 1734220800000,
+      "last": 1797278400000
+    },
+    "XRP-EUR": {
+      "candles": 4379,
+      "expected": 4380,
+      "first": 1734220800000,
+      "last": 1797278400000
+    },
+    "LINK-EUR": {
+      "candles": 4379,
+      "expected": 4380,
+      "first": 1734220800000,
+      "last": 1797278400000
+    },
+    "HYPE-EUR": {
+      "candles": 4356,
+      "expected": 4380,
+      "first": 1734523200000,
+      "last": 1797278400000
+    },
+    "LTC-EUR": {
+      "candles": 4378,
+      "expected": 4380,
+      "first": 1734220800000,
+      "last": 1797278400000
+    },
+    "ALGO-EUR": {
+      "candles": 4376,
+      "expected": 4380,
+      "first": 1734220800000,
+      "last": 1797278400000
+    },
+    "ENA-EUR": {
+      "candles": 4377,
+      "expected": 4380,
+      "first": 1734220800000,
+      "last": 1797278400000
+    },
+    "KAIA-EUR": {
+      "candles": 3866,
+      "expected": 4380,
+      "first": 1734220800000,
+      "last": 1797278400000
+    },
+    "DOT-EUR": {
+      "candles": 4377,
+      "expected": 4380,
+      "first": 1734220800000,
+      "last": 1797278400000
+    },
+    "STRK-EUR": {
+      "candles": 4291,
+      "expected": 4380,
+      "first": 1734220800000,
+      "last": 1797278400000
+    },
+    "ICNT-EUR": {
+      "candles": 3174,
+      "expected": 4380,
+      "first": 1751529600000,
+      "last": 1797278400000
+    }
+  },
+  "errors": {},
+  "fee_each_side": 0.0025,
+  "friction_each_side": [
+    0.001,
+    0.003
+  ],
+  "results": {
+    "momentum": {
+      "development": {
+        "0.001": {
+          "status": "experimental",
+          "trades": 16,
+          "wins": 1,
+          "losses": 15,
+          "net_eur": -10.2692,
+          "max_drawdown_eur": 10.6208,
+          "halted": true,
+          "worst_trade_eur": -0.98552,
+          "ledger": [
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1735848000000,
+              "exit_utc_ms": 1735891200000,
+              "pnl": -0.820875,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1735905600000,
+              "exit_utc_ms": 1736251200000,
+              "pnl": -0.82757,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1736611200000,
+              "exit_utc_ms": 1736870400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1736913600000,
+              "exit_utc_ms": 1737259200000,
+              "pnl": -0.665637,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1737288000000,
+              "exit_utc_ms": 1737316800000,
+              "pnl": -0.961342,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1737648000000,
+              "exit_utc_ms": 1737662400000,
+              "pnl": -0.682038,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1737864000000,
+              "exit_utc_ms": 1737936000000,
+              "pnl": -0.928856,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1738238400000,
+              "exit_utc_ms": 1738339200000,
+              "pnl": -0.517977,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1738353600000,
+              "exit_utc_ms": 1738425600000,
+              "pnl": -0.779365,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1739520000000,
+              "exit_utc_ms": 1739664000000,
+              "pnl": -0.984484,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1739707200000,
+              "exit_utc_ms": 1739764800000,
+              "pnl": -0.98552,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1740009600000,
+              "exit_utc_ms": 1740038400000,
+              "pnl": -0.956336,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1740052800000,
+              "exit_utc_ms": 1740153600000,
+              "pnl": -0.65189,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1740211200000,
+              "exit_utc_ms": 1740340800000,
+              "pnl": -0.82978,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1740355200000,
+              "exit_utc_ms": 1740355200000,
+              "pnl": -0.72995,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1740974400000,
+              "exit_utc_ms": 1740988800000,
+              "pnl": -0.9476,
+              "reason": "stop"
+            }
+          ]
+        },
+        "0.003": {
+          "status": "invalid_gap",
+          "trades": 18,
+          "wins": 2,
+          "losses": 16,
+          "net_eur": null,
+          "max_drawdown_eur": 9.2398,
+          "halted": false,
+          "worst_trade_eur": -0.960709,
+          "ledger": [
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1735848000000,
+              "exit_utc_ms": 1735891200000,
+              "pnl": -0.897438,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1735905600000,
+              "exit_utc_ms": 1736251200000,
+              "pnl": -0.904107,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1736611200000,
+              "exit_utc_ms": 1736870400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1736913600000,
+              "exit_utc_ms": 1737259200000,
+              "pnl": -0.74282,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1737648000000,
+              "exit_utc_ms": 1737662400000,
+              "pnl": -0.759156,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1738238400000,
+              "exit_utc_ms": 1738339200000,
+              "pnl": -0.59575,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1738353600000,
+              "exit_utc_ms": 1738425600000,
+              "pnl": -0.856095,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1740052800000,
+              "exit_utc_ms": 1740153600000,
+              "pnl": -0.729128,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1740211200000,
+              "exit_utc_ms": 1740340800000,
+              "pnl": -0.906308,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1740355200000,
+              "exit_utc_ms": 1740355200000,
+              "pnl": -0.806876,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1742068800000,
+              "exit_utc_ms": 1742112000000,
+              "pnl": -0.960709,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1742184000000,
+              "exit_utc_ms": 1742256000000,
+              "pnl": -0.810692,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1742328000000,
+              "exit_utc_ms": 1742932800000,
+              "pnl": 1.334445,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1742932800000,
+              "exit_utc_ms": 1742990400000,
+              "pnl": -0.669814,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1743004800000,
+              "exit_utc_ms": 1743134400000,
+              "pnl": -0.863356,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1744516800000,
+              "exit_utc_ms": 1744574400000,
+              "pnl": -0.903248,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1744588800000,
+              "exit_utc_ms": 1745193600000,
+              "pnl": -0.05709,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1745193600000,
+              "exit_utc_ms": 1745251200000,
+              "pnl": -0.715873,
+              "reason": "stop"
+            }
+          ]
+        }
+      },
+      "validation": {
+        "0.001": {
+          "status": "experimental",
+          "trades": 32,
+          "wins": 9,
+          "losses": 23,
+          "net_eur": -2.2375,
+          "max_drawdown_eur": 5.9471,
+          "halted": false,
+          "worst_trade_eur": -0.957271,
+          "ledger": [
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1772064000000,
+              "exit_utc_ms": 1772179200000,
+              "pnl": -0.911786,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1772424000000,
+              "exit_utc_ms": 1772625600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1772640000000,
+              "exit_utc_ms": 1772726400000,
+              "pnl": -0.957271,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1772740800000,
+              "exit_utc_ms": 1772798400000,
+              "pnl": -0.827703,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1773057600000,
+              "exit_utc_ms": 1773086400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1773115200000,
+              "exit_utc_ms": 1773720000000,
+              "pnl": 1.517248,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1773720000000,
+              "exit_utc_ms": 1773921600000,
+              "pnl": -0.841308,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1774123200000,
+              "exit_utc_ms": 1774137600000,
+              "pnl": -0.834063,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1774454400000,
+              "exit_utc_ms": 1774512000000,
+              "pnl": -0.84524,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1774713600000,
+              "exit_utc_ms": 1774785600000,
+              "pnl": -0.805322,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1775505600000,
+              "exit_utc_ms": 1775505600000,
+              "pnl": -0.56281,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1775520000000,
+              "exit_utc_ms": 1776110400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1776124800000,
+              "exit_utc_ms": 1776585600000,
+              "pnl": -0.813592,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1776600000000,
+              "exit_utc_ms": 1776628800000,
+              "pnl": -0.487845,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1776772800000,
+              "exit_utc_ms": 1777377600000,
+              "pnl": -0.064474,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1777651200000,
+              "exit_utc_ms": 1778256000000,
+              "pnl": 0.262483,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1778256000000,
+              "exit_utc_ms": 1778587200000,
+              "pnl": -0.71835,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1778616000000,
+              "exit_utc_ms": 1778673600000,
+              "pnl": -0.723886,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1778774400000,
+              "exit_utc_ms": 1778817600000,
+              "pnl": -0.799769,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1778832000000,
+              "exit_utc_ms": 1778904000000,
+              "pnl": -0.712955,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1779264000000,
+              "exit_utc_ms": 1779307200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1779465600000,
+              "exit_utc_ms": 1779465600000,
+              "pnl": -0.686752,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1781496000000,
+              "exit_utc_ms": 1781582400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1781596800000,
+              "exit_utc_ms": 1781611200000,
+              "pnl": -0.504741,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1781625600000,
+              "exit_utc_ms": 1781784000000,
+              "pnl": -0.810027,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1782000000000,
+              "exit_utc_ms": 1782028800000,
+              "pnl": -0.925025,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1782043200000,
+              "exit_utc_ms": 1782187200000,
+              "pnl": -0.47156,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1782748800000,
+              "exit_utc_ms": 1782979200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1783008000000,
+              "exit_utc_ms": 1783497600000,
+              "pnl": -0.921576,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1783684800000,
+              "exit_utc_ms": 1783900800000,
+              "pnl": -0.47487,
+              "reason": "stop"
+            },
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1784044800000,
+              "exit_utc_ms": 1784246400000,
+              "pnl": -0.793538,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1784347200000,
+              "exit_utc_ms": 1784678400000,
+              "pnl": 0.477245,
+              "reason": "time_or_end"
+            }
+          ]
+        },
+        "0.003": {
+          "status": "experimental",
+          "trades": 28,
+          "wins": 7,
+          "losses": 21,
+          "net_eur": -6.196,
+          "max_drawdown_eur": 8.3599,
+          "halted": false,
+          "worst_trade_eur": -0.997738,
+          "ledger": [
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1772064000000,
+              "exit_utc_ms": 1772179200000,
+              "pnl": -0.987987,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1772467200000,
+              "exit_utc_ms": 1772956800000,
+              "pnl": -0.910317,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1773057600000,
+              "exit_utc_ms": 1773086400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1773115200000,
+              "exit_utc_ms": 1773720000000,
+              "pnl": 1.431351,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1773720000000,
+              "exit_utc_ms": 1773921600000,
+              "pnl": -0.91779,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1774123200000,
+              "exit_utc_ms": 1774137600000,
+              "pnl": -0.910574,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1774454400000,
+              "exit_utc_ms": 1774512000000,
+              "pnl": -0.921706,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1774713600000,
+              "exit_utc_ms": 1774785600000,
+              "pnl": -0.881948,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1775505600000,
+              "exit_utc_ms": 1775505600000,
+              "pnl": -0.640404,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1775520000000,
+              "exit_utc_ms": 1776110400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1776124800000,
+              "exit_utc_ms": 1776585600000,
+              "pnl": -0.890184,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1776600000000,
+              "exit_utc_ms": 1776628800000,
+              "pnl": -0.565738,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1776772800000,
+              "exit_utc_ms": 1777377600000,
+              "pnl": -0.144057,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1777651200000,
+              "exit_utc_ms": 1778256000000,
+              "pnl": 0.181595,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1778256000000,
+              "exit_utc_ms": 1778587200000,
+              "pnl": -0.795323,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1778616000000,
+              "exit_utc_ms": 1778673600000,
+              "pnl": -0.800836,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1778774400000,
+              "exit_utc_ms": 1778817600000,
+              "pnl": -0.876416,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1778832000000,
+              "exit_utc_ms": 1778904000000,
+              "pnl": -0.789949,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1779465600000,
+              "exit_utc_ms": 1779465600000,
+              "pnl": -0.763851,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1781496000000,
+              "exit_utc_ms": 1781582400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1781596800000,
+              "exit_utc_ms": 1781611200000,
+              "pnl": -0.582566,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1781625600000,
+              "exit_utc_ms": 1781784000000,
+              "pnl": -0.886634,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1782000000000,
+              "exit_utc_ms": 1782201600000,
+              "pnl": -0.517406,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1782748800000,
+              "exit_utc_ms": 1782979200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1783008000000,
+              "exit_utc_ms": 1783497600000,
+              "pnl": -0.997738,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1783684800000,
+              "exit_utc_ms": 1783900800000,
+              "pnl": -0.552815,
+              "reason": "stop"
+            },
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1784044800000,
+              "exit_utc_ms": 1784246400000,
+              "pnl": -0.870211,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1784347200000,
+              "exit_utc_ms": 1784678400000,
+              "pnl": 0.395499,
+              "reason": "time_or_end"
+            }
+          ]
+        }
+      },
+      "holdout": {
+        "0.001": {
+          "status": "experimental",
+          "trades": 29,
+          "wins": 7,
+          "losses": 22,
+          "net_eur": -1.5584,
+          "max_drawdown_eur": 5.0377,
+          "halted": false,
+          "worst_trade_eur": -0.975069,
+          "ledger": [
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1784692800000,
+              "exit_utc_ms": 1784808000000,
+              "pnl": -0.473266,
+              "reason": "stop"
+            },
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1784822400000,
+              "exit_utc_ms": 1784894400000,
+              "pnl": -0.691242,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1785067200000,
+              "exit_utc_ms": 1785153600000,
+              "pnl": -0.39153,
+              "reason": "stop"
+            },
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1785168000000,
+              "exit_utc_ms": 1785182400000,
+              "pnl": -0.748371,
+              "reason": "stop"
+            },
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1785859200000,
+              "exit_utc_ms": 1786248000000,
+              "pnl": -0.805537,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1786262400000,
+              "exit_utc_ms": 1786363200000,
+              "pnl": -0.316477,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1786377600000,
+              "exit_utc_ms": 1786910400000,
+              "pnl": -0.595604,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1786924800000,
+              "exit_utc_ms": 1787169600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1787198400000,
+              "exit_utc_ms": 1787227200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1787428800000,
+              "exit_utc_ms": 1788033600000,
+              "pnl": 0.200402,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1788033600000,
+              "exit_utc_ms": 1788120000000,
+              "pnl": -0.808841,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1788177600000,
+              "exit_utc_ms": 1788278400000,
+              "pnl": -0.386597,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1788307200000,
+              "exit_utc_ms": 1788350400000,
+              "pnl": -0.844035,
+              "reason": "gap_stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1788379200000,
+              "exit_utc_ms": 1788681600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1788696000000,
+              "exit_utc_ms": 1788753600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1788768000000,
+              "exit_utc_ms": 1788984000000,
+              "pnl": -0.881264,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1789142400000,
+              "exit_utc_ms": 1789286400000,
+              "pnl": -0.669622,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1789315200000,
+              "exit_utc_ms": 1789430400000,
+              "pnl": -0.605508,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1789444800000,
+              "exit_utc_ms": 1789473600000,
+              "pnl": -0.761684,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1789876800000,
+              "exit_utc_ms": 1790323200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1790337600000,
+              "exit_utc_ms": 1790640000000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1790683200000,
+              "exit_utc_ms": 1790683200000,
+              "pnl": -0.529767,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1790784000000,
+              "exit_utc_ms": 1791388800000,
+              "pnl": -0.284929,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1791720000000,
+              "exit_utc_ms": 1791835200000,
+              "pnl": -0.975069,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1792598400000,
+              "exit_utc_ms": 1792627200000,
+              "pnl": -0.42965,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793232000000,
+              "exit_utc_ms": 1793232000000,
+              "pnl": -0.680486,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1795838400000,
+              "exit_utc_ms": 1795939200000,
+              "pnl": -0.740285,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1795996800000,
+              "exit_utc_ms": 1796270400000,
+              "pnl": -0.873647,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1797206400000,
+              "exit_utc_ms": 1797292800000,
+              "pnl": -0.265385,
+              "reason": "time_or_end"
+            }
+          ]
+        },
+        "0.003": {
+          "status": "experimental",
+          "trades": 27,
+          "wins": 5,
+          "losses": 22,
+          "net_eur": -6.9019,
+          "max_drawdown_eur": 7.5903,
+          "halted": false,
+          "worst_trade_eur": -0.957586,
+          "ledger": [
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1784692800000,
+              "exit_utc_ms": 1784808000000,
+              "pnl": -0.551217,
+              "reason": "stop"
+            },
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1784822400000,
+              "exit_utc_ms": 1784894400000,
+              "pnl": -0.768323,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1785067200000,
+              "exit_utc_ms": 1785153600000,
+              "pnl": -0.469807,
+              "reason": "stop"
+            },
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1785168000000,
+              "exit_utc_ms": 1785182400000,
+              "pnl": -0.825224,
+              "reason": "stop"
+            },
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1785859200000,
+              "exit_utc_ms": 1786248000000,
+              "pnl": -0.882162,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1786262400000,
+              "exit_utc_ms": 1786363200000,
+              "pnl": -0.395054,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1786377600000,
+              "exit_utc_ms": 1786910400000,
+              "pnl": -0.673067,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1786924800000,
+              "exit_utc_ms": 1787169600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1787457600000,
+              "exit_utc_ms": 1788062400000,
+              "pnl": 0.381672,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1788177600000,
+              "exit_utc_ms": 1788278400000,
+              "pnl": -0.464894,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1788307200000,
+              "exit_utc_ms": 1788350400000,
+              "pnl": -0.920506,
+              "reason": "gap_stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1788379200000,
+              "exit_utc_ms": 1788681600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1788696000000,
+              "exit_utc_ms": 1788753600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1788768000000,
+              "exit_utc_ms": 1788984000000,
+              "pnl": -0.957586,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1789142400000,
+              "exit_utc_ms": 1789286400000,
+              "pnl": -0.74679,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1789315200000,
+              "exit_utc_ms": 1789430400000,
+              "pnl": -0.682931,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1789444800000,
+              "exit_utc_ms": 1789473600000,
+              "pnl": -0.838484,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1789876800000,
+              "exit_utc_ms": 1790323200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1790337600000,
+              "exit_utc_ms": 1790640000000,
+              "pnl": -0.821106,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1790683200000,
+              "exit_utc_ms": 1790683200000,
+              "pnl": -0.607493,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1790784000000,
+              "exit_utc_ms": 1791388800000,
+              "pnl": -0.363632,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1791734400000,
+              "exit_utc_ms": 1791820800000,
+              "pnl": -0.905753,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1792598400000,
+              "exit_utc_ms": 1792627200000,
+              "pnl": -0.507776,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793232000000,
+              "exit_utc_ms": 1793232000000,
+              "pnl": -0.75761,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1795838400000,
+              "exit_utc_ms": 1795939200000,
+              "pnl": -0.81717,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1795996800000,
+              "exit_utc_ms": 1796270400000,
+              "pnl": -0.95,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1797220800000,
+              "exit_utc_ms": 1797292800000,
+              "pnl": -0.376946,
+              "reason": "time_or_end"
+            }
+          ]
+        }
+      }
+    },
+    "pullback": {
+      "development": {
+        "0.001": {
+          "status": "invalid_gap",
+          "trades": 12,
+          "wins": 2,
+          "losses": 10,
+          "net_eur": null,
+          "max_drawdown_eur": 6.7473,
+          "halted": false,
+          "worst_trade_eur": -0.990494,
+          "ledger": [
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1736107200000,
+              "exit_utc_ms": 1736251200000,
+              "pnl": -0.698769,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1737259200000,
+              "exit_utc_ms": 1737273600000,
+              "pnl": -0.789683,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1737648000000,
+              "exit_utc_ms": 1737662400000,
+              "pnl": -0.682038,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1737705600000,
+              "exit_utc_ms": 1737936000000,
+              "pnl": -0.689988,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1738324800000,
+              "exit_utc_ms": 1738396800000,
+              "pnl": -0.780637,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1739966400000,
+              "exit_utc_ms": 1740153600000,
+              "pnl": -0.990494,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1740182400000,
+              "exit_utc_ms": 1740355200000,
+              "pnl": -0.837919,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1742184000000,
+              "exit_utc_ms": 1742256000000,
+              "pnl": -0.853257,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1742328000000,
+              "exit_utc_ms": 1742932800000,
+              "pnl": 1.419954,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1743048000000,
+              "exit_utc_ms": 1743134400000,
+              "pnl": -0.913485,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1744603200000,
+              "exit_utc_ms": 1744790400000,
+              "pnl": -0.930935,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1744819200000,
+              "exit_utc_ms": 1745323200000,
+              "pnl": 2.0,
+              "reason": "target"
+            }
+          ]
+        },
+        "0.003": {
+          "status": "invalid_gap",
+          "trades": 10,
+          "wins": 1,
+          "losses": 9,
+          "net_eur": null,
+          "max_drawdown_eur": 6.8303,
+          "halted": false,
+          "worst_trade_eur": -0.989679,
+          "ledger": [
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1736107200000,
+              "exit_utc_ms": 1736251200000,
+              "pnl": -0.77582,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1737259200000,
+              "exit_utc_ms": 1737273600000,
+              "pnl": -0.866371,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1737648000000,
+              "exit_utc_ms": 1737662400000,
+              "pnl": -0.759156,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1737705600000,
+              "exit_utc_ms": 1737936000000,
+              "pnl": -0.767074,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1738324800000,
+              "exit_utc_ms": 1738396800000,
+              "pnl": -0.857362,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1740081600000,
+              "exit_utc_ms": 1740153600000,
+              "pnl": -0.730674,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1740182400000,
+              "exit_utc_ms": 1740355200000,
+              "pnl": -0.914414,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1742184000000,
+              "exit_utc_ms": 1742256000000,
+              "pnl": -0.929691,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1742328000000,
+              "exit_utc_ms": 1742932800000,
+              "pnl": 1.334445,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1743048000000,
+              "exit_utc_ms": 1743134400000,
+              "pnl": -0.989679,
+              "reason": "stop"
+            }
+          ]
+        }
+      },
+      "validation": {
+        "0.001": {
+          "status": "experimental",
+          "trades": 23,
+          "wins": 8,
+          "losses": 15,
+          "net_eur": 0.4208,
+          "max_drawdown_eur": 4.6099,
+          "halted": false,
+          "worst_trade_eur": -0.836302,
+          "ledger": [
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1772308800000,
+              "exit_utc_ms": 1772913600000,
+              "pnl": -0.07168,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1773000000000,
+              "exit_utc_ms": 1773072000000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1773115200000,
+              "exit_utc_ms": 1773619200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1773878400000,
+              "exit_utc_ms": 1773921600000,
+              "pnl": -0.836302,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1774051200000,
+              "exit_utc_ms": 1774123200000,
+              "pnl": -0.517265,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1774598400000,
+              "exit_utc_ms": 1774598400000,
+              "pnl": -0.702015,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1774684800000,
+              "exit_utc_ms": 1774814400000,
+              "pnl": -0.772671,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1775592000000,
+              "exit_utc_ms": 1776196800000,
+              "pnl": 1.011724,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1776225600000,
+              "exit_utc_ms": 1776830400000,
+              "pnl": 0.902786,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1776945600000,
+              "exit_utc_ms": 1777478400000,
+              "pnl": -0.447439,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1777838400000,
+              "exit_utc_ms": 1778443200000,
+              "pnl": 0.863847,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1778486400000,
+              "exit_utc_ms": 1778587200000,
+              "pnl": -0.685927,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1778616000000,
+              "exit_utc_ms": 1778673600000,
+              "pnl": -0.723886,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1778774400000,
+              "exit_utc_ms": 1778817600000,
+              "pnl": -0.799769,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1778889600000,
+              "exit_utc_ms": 1778904000000,
+              "pnl": -0.552843,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1781640000000,
+              "exit_utc_ms": 1781784000000,
+              "pnl": -0.600127,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1781884800000,
+              "exit_utc_ms": 1782201600000,
+              "pnl": -0.545896,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1782619200000,
+              "exit_utc_ms": 1782936000000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1783238400000,
+              "exit_utc_ms": 1783468800000,
+              "pnl": -0.580148,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1783584000000,
+              "exit_utc_ms": 1784188800000,
+              "pnl": 0.188546,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1784217600000,
+              "exit_utc_ms": 1784232000000,
+              "pnl": -0.764704,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1784260800000,
+              "exit_utc_ms": 1784275200000,
+              "pnl": -0.665675,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1784318400000,
+              "exit_utc_ms": 1784678400000,
+              "pnl": 0.720217,
+              "reason": "time_or_end"
+            }
+          ]
+        },
+        "0.003": {
+          "status": "experimental",
+          "trades": 23,
+          "wins": 8,
+          "losses": 15,
+          "net_eur": -1.1538,
+          "max_drawdown_eur": 5.7916,
+          "halted": false,
+          "worst_trade_eur": -0.912804,
+          "ledger": [
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1772308800000,
+              "exit_utc_ms": 1772913600000,
+              "pnl": -0.151234,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1773000000000,
+              "exit_utc_ms": 1773072000000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1773115200000,
+              "exit_utc_ms": 1773619200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1773878400000,
+              "exit_utc_ms": 1773921600000,
+              "pnl": -0.912804,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1774051200000,
+              "exit_utc_ms": 1774123200000,
+              "pnl": -0.59504,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1774598400000,
+              "exit_utc_ms": 1774598400000,
+              "pnl": -0.779053,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1774684800000,
+              "exit_utc_ms": 1774814400000,
+              "pnl": -0.849427,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1775592000000,
+              "exit_utc_ms": 1776196800000,
+              "pnl": 0.927844,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1776225600000,
+              "exit_utc_ms": 1776830400000,
+              "pnl": 0.819341,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1776945600000,
+              "exit_utc_ms": 1777478400000,
+              "pnl": -0.525493,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1777838400000,
+              "exit_utc_ms": 1778443200000,
+              "pnl": 0.780558,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1778486400000,
+              "exit_utc_ms": 1778587200000,
+              "pnl": -0.763029,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1778616000000,
+              "exit_utc_ms": 1778673600000,
+              "pnl": -0.800836,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1778774400000,
+              "exit_utc_ms": 1778817600000,
+              "pnl": -0.876416,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1778889600000,
+              "exit_utc_ms": 1778904000000,
+              "pnl": -0.630477,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1781640000000,
+              "exit_utc_ms": 1781784000000,
+              "pnl": -0.677572,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1781884800000,
+              "exit_utc_ms": 1782201600000,
+              "pnl": -0.623557,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1782691200000,
+              "exit_utc_ms": 1782979200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1783238400000,
+              "exit_utc_ms": 1783468800000,
+              "pnl": -0.657672,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1783584000000,
+              "exit_utc_ms": 1784188800000,
+              "pnl": 0.107952,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1784217600000,
+              "exit_utc_ms": 1784232000000,
+              "pnl": -0.841492,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1784260800000,
+              "exit_utc_ms": 1784275200000,
+              "pnl": -0.742858,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1784318400000,
+              "exit_utc_ms": 1784678400000,
+              "pnl": 0.637501,
+              "reason": "time_or_end"
+            }
+          ]
+        }
+      },
+      "holdout": {
+        "0.001": {
+          "status": "experimental",
+          "trades": 26,
+          "wins": 5,
+          "losses": 21,
+          "net_eur": -4.6033,
+          "max_drawdown_eur": 5.0082,
+          "halted": false,
+          "worst_trade_eur": -0.971222,
+          "ledger": [
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1784721600000,
+              "exit_utc_ms": 1784822400000,
+              "pnl": -0.522604,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1784836800000,
+              "exit_utc_ms": 1784880000000,
+              "pnl": -0.510697,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1785009600000,
+              "exit_utc_ms": 1785283200000,
+              "pnl": -0.464599,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1785312000000,
+              "exit_utc_ms": 1785355200000,
+              "pnl": -0.672988,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1785412800000,
+              "exit_utc_ms": 1785484800000,
+              "pnl": -0.612507,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1786032000000,
+              "exit_utc_ms": 1786118400000,
+              "pnl": -0.683577,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1786147200000,
+              "exit_utc_ms": 1786550400000,
+              "pnl": -0.388982,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1786593600000,
+              "exit_utc_ms": 1786708800000,
+              "pnl": -0.484427,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1786752000000,
+              "exit_utc_ms": 1786809600000,
+              "pnl": -0.582266,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1787040000000,
+              "exit_utc_ms": 1787169600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1787630400000,
+              "exit_utc_ms": 1787659200000,
+              "pnl": -0.963167,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1787716800000,
+              "exit_utc_ms": 1788321600000,
+              "pnl": -0.408912,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1788379200000,
+              "exit_utc_ms": 1788681600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1788811200000,
+              "exit_utc_ms": 1788984000000,
+              "pnl": -0.699144,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1789113600000,
+              "exit_utc_ms": 1789473600000,
+              "pnl": -0.511426,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1789905600000,
+              "exit_utc_ms": 1790265600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1790337600000,
+              "exit_utc_ms": 1790568000000,
+              "pnl": -0.497541,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1790596800000,
+              "exit_utc_ms": 1790640000000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1790668800000,
+              "exit_utc_ms": 1791273600000,
+              "pnl": 0.167527,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1791273600000,
+              "exit_utc_ms": 1791331200000,
+              "pnl": -0.385756,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793577600000,
+              "exit_utc_ms": 1793592000000,
+              "pnl": -0.652607,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793721600000,
+              "exit_utc_ms": 1793750400000,
+              "pnl": -0.777124,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793793600000,
+              "exit_utc_ms": 1793865600000,
+              "pnl": -0.971222,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1795939200000,
+              "exit_utc_ms": 1795982400000,
+              "pnl": -0.693692,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1796011200000,
+              "exit_utc_ms": 1796155200000,
+              "pnl": -0.679467,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1796241600000,
+              "exit_utc_ms": 1796270400000,
+              "pnl": -0.608152,
+              "reason": "stop"
+            }
+          ]
+        },
+        "0.003": {
+          "status": "experimental",
+          "trades": 24,
+          "wins": 5,
+          "losses": 19,
+          "net_eur": -4.2232,
+          "max_drawdown_eur": 5.7866,
+          "halted": false,
+          "worst_trade_eur": -0.853863,
+          "ledger": [
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1784721600000,
+              "exit_utc_ms": 1784822400000,
+              "pnl": -0.600359,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1784836800000,
+              "exit_utc_ms": 1784880000000,
+              "pnl": -0.588499,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1785009600000,
+              "exit_utc_ms": 1785283200000,
+              "pnl": -0.542585,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1785312000000,
+              "exit_utc_ms": 1785355200000,
+              "pnl": -0.750142,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1785412800000,
+              "exit_utc_ms": 1785484800000,
+              "pnl": -0.689902,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1786032000000,
+              "exit_utc_ms": 1786118400000,
+              "pnl": -0.760688,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1786147200000,
+              "exit_utc_ms": 1786550400000,
+              "pnl": -0.46727,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1786593600000,
+              "exit_utc_ms": 1786708800000,
+              "pnl": -0.562334,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1786752000000,
+              "exit_utc_ms": 1786809600000,
+              "pnl": -0.659782,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1787040000000,
+              "exit_utc_ms": 1787169600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1787716800000,
+              "exit_utc_ms": 1788321600000,
+              "pnl": -0.48712,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1788379200000,
+              "exit_utc_ms": 1788681600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1788811200000,
+              "exit_utc_ms": 1788984000000,
+              "pnl": -0.776193,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1789113600000,
+              "exit_utc_ms": 1789473600000,
+              "pnl": -0.589225,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1789905600000,
+              "exit_utc_ms": 1790265600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1790337600000,
+              "exit_utc_ms": 1790568000000,
+              "pnl": -0.575395,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1790596800000,
+              "exit_utc_ms": 1790640000000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1790668800000,
+              "exit_utc_ms": 1791273600000,
+              "pnl": 0.087018,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1791273600000,
+              "exit_utc_ms": 1791331200000,
+              "pnl": -0.464057,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793577600000,
+              "exit_utc_ms": 1793592000000,
+              "pnl": -0.729842,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793721600000,
+              "exit_utc_ms": 1793750400000,
+              "pnl": -0.853863,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1795939200000,
+              "exit_utc_ms": 1795982400000,
+              "pnl": -0.770763,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1796011200000,
+              "exit_utc_ms": 1796155200000,
+              "pnl": -0.756595,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1796241600000,
+              "exit_utc_ms": 1796270400000,
+              "pnl": -0.685564,
+              "reason": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "breakout": {
+      "development": {
+        "0.001": {
+          "status": "invalid_gap",
+          "trades": 10,
+          "wins": 1,
+          "losses": 9,
+          "net_eur": null,
+          "max_drawdown_eur": 4.5897,
+          "halted": false,
+          "worst_trade_eur": -0.877073,
+          "ledger": [
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1735848000000,
+              "exit_utc_ms": 1736265600000,
+              "pnl": -0.533564,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1736625600000,
+              "exit_utc_ms": 1736755200000,
+              "pnl": -0.877073,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1736956800000,
+              "exit_utc_ms": 1737259200000,
+              "pnl": -0.670596,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1738339200000,
+              "exit_utc_ms": 1738339200000,
+              "pnl": -0.732892,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1739188800000,
+              "exit_utc_ms": 1739246400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1740139200000,
+              "exit_utc_ms": 1740139200000,
+              "pnl": -0.588379,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1740153600000,
+              "exit_utc_ms": 1740153600000,
+              "pnl": -0.681383,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1742400000000,
+              "exit_utc_ms": 1742400000000,
+              "pnl": -0.868073,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1742788800000,
+              "exit_utc_ms": 1743134400000,
+              "pnl": -0.654419,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1745035200000,
+              "exit_utc_ms": 1745251200000,
+              "pnl": -0.774814,
+              "reason": "stop"
+            }
+          ]
+        },
+        "0.003": {
+          "status": "invalid_gap",
+          "trades": 10,
+          "wins": 1,
+          "losses": 9,
+          "net_eur": null,
+          "max_drawdown_eur": 5.3618,
+          "halted": false,
+          "worst_trade_eur": -0.953412,
+          "ledger": [
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1735848000000,
+              "exit_utc_ms": 1736265600000,
+              "pnl": -0.611275,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1736625600000,
+              "exit_utc_ms": 1736755200000,
+              "pnl": -0.953412,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1736956800000,
+              "exit_utc_ms": 1737259200000,
+              "pnl": -0.747759,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1738339200000,
+              "exit_utc_ms": 1738339200000,
+              "pnl": -0.809807,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1739188800000,
+              "exit_utc_ms": 1739246400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1740139200000,
+              "exit_utc_ms": 1740139200000,
+              "pnl": -0.66587,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1740153600000,
+              "exit_utc_ms": 1740153600000,
+              "pnl": -0.758503,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1742400000000,
+              "exit_utc_ms": 1742400000000,
+              "pnl": -0.944449,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1742788800000,
+              "exit_utc_ms": 1743134400000,
+              "pnl": -0.731647,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1745035200000,
+              "exit_utc_ms": 1745251200000,
+              "pnl": -0.851561,
+              "reason": "stop"
+            }
+          ]
+        }
+      },
+      "validation": {
+        "0.001": {
+          "status": "experimental",
+          "trades": 25,
+          "wins": 5,
+          "losses": 20,
+          "net_eur": -7.043,
+          "max_drawdown_eur": 8.845,
+          "halted": false,
+          "worst_trade_eur": -0.948398,
+          "ledger": [
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1772467200000,
+              "exit_utc_ms": 1772524800000,
+              "pnl": -0.823763,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1772625600000,
+              "exit_utc_ms": 1772798400000,
+              "pnl": -0.842889,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1773072000000,
+              "exit_utc_ms": 1773230400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1773374400000,
+              "exit_utc_ms": 1773907200000,
+              "pnl": -0.784388,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1775001600000,
+              "exit_utc_ms": 1775016000000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1775448000000,
+              "exit_utc_ms": 1775505600000,
+              "pnl": -0.500402,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1775606400000,
+              "exit_utc_ms": 1775692800000,
+              "pnl": -0.76571,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1775836800000,
+              "exit_utc_ms": 1775995200000,
+              "pnl": -0.948398,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1776110400000,
+              "exit_utc_ms": 1776614400000,
+              "pnl": -0.774889,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1776844800000,
+              "exit_utc_ms": 1776888000000,
+              "pnl": -0.577664,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1777089600000,
+              "exit_utc_ms": 1777622400000,
+              "pnl": -0.736567,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1777651200000,
+              "exit_utc_ms": 1778256000000,
+              "pnl": 0.262483,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1778270400000,
+              "exit_utc_ms": 1778371200000,
+              "pnl": -0.91653,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1778443200000,
+              "exit_utc_ms": 1778443200000,
+              "pnl": -0.64176,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1778457600000,
+              "exit_utc_ms": 1778457600000,
+              "pnl": -0.544123,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1778529600000,
+              "exit_utc_ms": 1778544000000,
+              "pnl": -0.624563,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1778788800000,
+              "exit_utc_ms": 1778817600000,
+              "pnl": -0.67683,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1779292800000,
+              "exit_utc_ms": 1779321600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1781481600000,
+              "exit_utc_ms": 1781784000000,
+              "pnl": -0.587953,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1782144000000,
+              "exit_utc_ms": 1782187200000,
+              "pnl": -0.452073,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1782763200000,
+              "exit_utc_ms": 1782820800000,
+              "pnl": -0.833691,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1782921600000,
+              "exit_utc_ms": 1783526400000,
+              "pnl": -0.327816,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1783785600000,
+              "exit_utc_ms": 1783814400000,
+              "pnl": -0.445576,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1784044800000,
+              "exit_utc_ms": 1784260800000,
+              "pnl": -0.600543,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1784563200000,
+              "exit_utc_ms": 1784678400000,
+              "pnl": 0.1006,
+              "reason": "time_or_end"
+            }
+          ]
+        },
+        "0.003": {
+          "status": "experimental",
+          "trades": 20,
+          "wins": 3,
+          "losses": 17,
+          "net_eur": -8.8414,
+          "max_drawdown_eur": 10.1606,
+          "halted": true,
+          "worst_trade_eur": -0.992712,
+          "ledger": [
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1772467200000,
+              "exit_utc_ms": 1772524800000,
+              "pnl": -0.900315,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1772625600000,
+              "exit_utc_ms": 1772798400000,
+              "pnl": -0.919364,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1773072000000,
+              "exit_utc_ms": 1773230400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1773374400000,
+              "exit_utc_ms": 1773907200000,
+              "pnl": -0.861097,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1775001600000,
+              "exit_utc_ms": 1775016000000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1775448000000,
+              "exit_utc_ms": 1775505600000,
+              "pnl": -0.578245,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1775606400000,
+              "exit_utc_ms": 1775692800000,
+              "pnl": -0.842494,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1775937600000,
+              "exit_utc_ms": 1775952000000,
+              "pnl": -0.705973,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1776110400000,
+              "exit_utc_ms": 1776614400000,
+              "pnl": -0.851636,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1776844800000,
+              "exit_utc_ms": 1776888000000,
+              "pnl": -0.655199,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1777089600000,
+              "exit_utc_ms": 1777622400000,
+              "pnl": -0.813467,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1777651200000,
+              "exit_utc_ms": 1778256000000,
+              "pnl": 0.181595,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1778270400000,
+              "exit_utc_ms": 1778371200000,
+              "pnl": -0.992712,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1778443200000,
+              "exit_utc_ms": 1778443200000,
+              "pnl": -0.719038,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1778457600000,
+              "exit_utc_ms": 1778457600000,
+              "pnl": -0.621791,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1778529600000,
+              "exit_utc_ms": 1778544000000,
+              "pnl": -0.70191,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1778788800000,
+              "exit_utc_ms": 1778817600000,
+              "pnl": -0.753968,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1781481600000,
+              "exit_utc_ms": 1781784000000,
+              "pnl": -0.665447,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1782144000000,
+              "exit_utc_ms": 1782187200000,
+              "pnl": -0.530109,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1782763200000,
+              "exit_utc_ms": 1782820800000,
+              "pnl": -0.910203,
+              "reason": "stop"
+            }
+          ]
+        }
+      },
+      "holdout": {
+        "0.001": {
+          "status": "experimental",
+          "trades": 25,
+          "wins": 8,
+          "losses": 17,
+          "net_eur": 4.7155,
+          "max_drawdown_eur": 3.7422,
+          "halted": false,
+          "worst_trade_eur": -0.883855,
+          "ledger": [
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1784736000000,
+              "exit_utc_ms": 1784894400000,
+              "pnl": -0.756464,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1785110400000,
+              "exit_utc_ms": 1785153600000,
+              "pnl": -0.42848,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1785772800000,
+              "exit_utc_ms": 1786147200000,
+              "pnl": -0.883855,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1786204800000,
+              "exit_utc_ms": 1786449600000,
+              "pnl": -0.540781,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1786492800000,
+              "exit_utc_ms": 1786752000000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1786766400000,
+              "exit_utc_ms": 1786766400000,
+              "pnl": -0.681514,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1786953600000,
+              "exit_utc_ms": 1787155200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1787169600000,
+              "exit_utc_ms": 1787313600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1787328000000,
+              "exit_utc_ms": 1787371200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1787832000000,
+              "exit_utc_ms": 1788278400000,
+              "pnl": -0.867056,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1788451200000,
+              "exit_utc_ms": 1788523200000,
+              "pnl": -0.528408,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1788580800000,
+              "exit_utc_ms": 1788782400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1788883200000,
+              "exit_utc_ms": 1788912000000,
+              "pnl": -0.826485,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1789142400000,
+              "exit_utc_ms": 1789286400000,
+              "pnl": -0.669622,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1789416000000,
+              "exit_utc_ms": 1789416000000,
+              "pnl": -0.632726,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1789718400000,
+              "exit_utc_ms": 1790107200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1790280000000,
+              "exit_utc_ms": 1790596800000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1790683200000,
+              "exit_utc_ms": 1790683200000,
+              "pnl": -0.529767,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1790928000000,
+              "exit_utc_ms": 1790956800000,
+              "pnl": -0.659866,
+              "reason": "stop"
+            },
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1791187200000,
+              "exit_utc_ms": 1791201600000,
+              "pnl": -0.783111,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1791230400000,
+              "exit_utc_ms": 1791273600000,
+              "pnl": -0.500776,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1792598400000,
+              "exit_utc_ms": 1792627200000,
+              "pnl": -0.42965,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793275200000,
+              "exit_utc_ms": 1793620800000,
+              "pnl": -0.839069,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1796284800000,
+              "exit_utc_ms": 1796284800000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1797264000000,
+              "exit_utc_ms": 1797278400000,
+              "pnl": -0.726878,
+              "reason": "stop"
+            }
+          ]
+        },
+        "0.003": {
+          "status": "experimental",
+          "trades": 25,
+          "wins": 6,
+          "losses": 19,
+          "net_eur": -2.1947,
+          "max_drawdown_eur": 5.7138,
+          "halted": false,
+          "worst_trade_eur": -0.960167,
+          "ledger": [
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1784736000000,
+              "exit_utc_ms": 1784894400000,
+              "pnl": -0.833285,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1785110400000,
+              "exit_utc_ms": 1785153600000,
+              "pnl": -0.50661,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1785772800000,
+              "exit_utc_ms": 1786147200000,
+              "pnl": -0.960167,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1786204800000,
+              "exit_utc_ms": 1786449600000,
+              "pnl": -0.618462,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1786492800000,
+              "exit_utc_ms": 1786752000000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1786766400000,
+              "exit_utc_ms": 1786766400000,
+              "pnl": -0.758634,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1786953600000,
+              "exit_utc_ms": 1787155200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1787169600000,
+              "exit_utc_ms": 1787356800000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1787371200000,
+              "exit_utc_ms": 1787371200000,
+              "pnl": -0.776883,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1787832000000,
+              "exit_utc_ms": 1788278400000,
+              "pnl": -0.943435,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1788451200000,
+              "exit_utc_ms": 1788523200000,
+              "pnl": -0.606139,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1788580800000,
+              "exit_utc_ms": 1788782400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1788883200000,
+              "exit_utc_ms": 1788912000000,
+              "pnl": -0.903026,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1789142400000,
+              "exit_utc_ms": 1789286400000,
+              "pnl": -0.74679,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1789416000000,
+              "exit_utc_ms": 1789416000000,
+              "pnl": -0.710041,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1789718400000,
+              "exit_utc_ms": 1790107200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1790337600000,
+              "exit_utc_ms": 1790640000000,
+              "pnl": -0.821106,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1790683200000,
+              "exit_utc_ms": 1790683200000,
+              "pnl": -0.607493,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1790928000000,
+              "exit_utc_ms": 1790956800000,
+              "pnl": -0.737073,
+              "reason": "stop"
+            },
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1791187200000,
+              "exit_utc_ms": 1791201600000,
+              "pnl": -0.859826,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1791230400000,
+              "exit_utc_ms": 1791273600000,
+              "pnl": -0.578618,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1792598400000,
+              "exit_utc_ms": 1792627200000,
+              "pnl": -0.507776,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793275200000,
+              "exit_utc_ms": 1793620800000,
+              "pnl": -0.91556,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1796284800000,
+              "exit_utc_ms": 1796284800000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1797264000000,
+              "exit_utc_ms": 1797278400000,
+              "pnl": -0.803817,
+              "reason": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "mean_reversion": {
+      "development": {
+        "0.001": {
+          "status": "invalid_gap",
+          "trades": 13,
+          "wins": 1,
+          "losses": 12,
+          "net_eur": null,
+          "max_drawdown_eur": 7.4371,
+          "halted": false,
+          "worst_trade_eur": -0.945481,
+          "ledger": [
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1736078400000,
+              "exit_utc_ms": 1736251200000,
+              "pnl": -0.72287,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1736265600000,
+              "exit_utc_ms": 1736294400000,
+              "pnl": -0.711239,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1736308800000,
+              "exit_utc_ms": 1736352000000,
+              "pnl": -0.820105,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1737936000000,
+              "exit_utc_ms": 1737936000000,
+              "pnl": -0.560442,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1737950400000,
+              "exit_utc_ms": 1737950400000,
+              "pnl": -0.425592,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1738411200000,
+              "exit_utc_ms": 1738454400000,
+              "pnl": -0.475753,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1739692800000,
+              "exit_utc_ms": 1739851200000,
+              "pnl": -0.893015,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1739865600000,
+              "exit_utc_ms": 1740355200000,
+              "pnl": -0.858809,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1742256000000,
+              "exit_utc_ms": 1742270400000,
+              "pnl": -0.798528,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1742284800000,
+              "exit_utc_ms": 1742385600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1742601600000,
+              "exit_utc_ms": 1743134400000,
+              "pnl": -0.945481,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1743148800000,
+              "exit_utc_ms": 1743206400000,
+              "pnl": -0.853644,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1743220800000,
+              "exit_utc_ms": 1743235200000,
+              "pnl": -0.940667,
+              "reason": "stop"
+            }
+          ]
+        },
+        "0.003": {
+          "status": "invalid_gap",
+          "trades": 14,
+          "wins": 1,
+          "losses": 13,
+          "net_eur": null,
+          "max_drawdown_eur": 8.614,
+          "halted": false,
+          "worst_trade_eur": -0.96929,
+          "ledger": [
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1736078400000,
+              "exit_utc_ms": 1736251200000,
+              "pnl": -0.799825,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1736265600000,
+              "exit_utc_ms": 1736294400000,
+              "pnl": -0.788241,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1736308800000,
+              "exit_utc_ms": 1736352000000,
+              "pnl": -0.896672,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1737936000000,
+              "exit_utc_ms": 1737936000000,
+              "pnl": -0.638045,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1737950400000,
+              "exit_utc_ms": 1737950400000,
+              "pnl": -0.503733,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1738411200000,
+              "exit_utc_ms": 1738454400000,
+              "pnl": -0.553694,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1739692800000,
+              "exit_utc_ms": 1739851200000,
+              "pnl": -0.96929,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1739865600000,
+              "exit_utc_ms": 1740355200000,
+              "pnl": -0.935221,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1742256000000,
+              "exit_utc_ms": 1742270400000,
+              "pnl": -0.875181,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1742284800000,
+              "exit_utc_ms": 1742385600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1742659200000,
+              "exit_utc_ms": 1743120000000,
+              "pnl": -0.791403,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1743134400000,
+              "exit_utc_ms": 1743134400000,
+              "pnl": -0.86715,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1743148800000,
+              "exit_utc_ms": 1743206400000,
+              "pnl": -0.930077,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1743220800000,
+              "exit_utc_ms": 1743235200000,
+              "pnl": -0.556339,
+              "reason": "stop"
+            }
+          ]
+        }
+      },
+      "validation": {
+        "0.001": {
+          "status": "experimental",
+          "trades": 17,
+          "wins": 8,
+          "losses": 9,
+          "net_eur": 2.1752,
+          "max_drawdown_eur": 4.4773,
+          "halted": false,
+          "worst_trade_eur": -0.907581,
+          "ledger": [
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1772251200000,
+              "exit_utc_ms": 1772251200000,
+              "pnl": -0.907581,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1772265600000,
+              "exit_utc_ms": 1772640000000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1772812800000,
+              "exit_utc_ms": 1773057600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1773460800000,
+              "exit_utc_ms": 1773518400000,
+              "pnl": -0.684993,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1773849600000,
+              "exit_utc_ms": 1774137600000,
+              "pnl": -0.814099,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1774180800000,
+              "exit_utc_ms": 1774785600000,
+              "pnl": 0.758186,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1775808000000,
+              "exit_utc_ms": 1776412800000,
+              "pnl": 1.080956,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1776571200000,
+              "exit_utc_ms": 1777176000000,
+              "pnl": 0.115801,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1777276800000,
+              "exit_utc_ms": 1777881600000,
+              "pnl": 0.141973,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1778155200000,
+              "exit_utc_ms": 1778169600000,
+              "pnl": -0.532587,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1778198400000,
+              "exit_utc_ms": 1778673600000,
+              "pnl": -0.574791,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1778688000000,
+              "exit_utc_ms": 1779048000000,
+              "pnl": -0.641419,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1781755200000,
+              "exit_utc_ms": 1781784000000,
+              "pnl": -0.811851,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1781798400000,
+              "exit_utc_ms": 1782316800000,
+              "pnl": -0.87539,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1783339200000,
+              "exit_utc_ms": 1783468800000,
+              "pnl": -0.573409,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1783483200000,
+              "exit_utc_ms": 1784088000000,
+              "pnl": 1.451258,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1784275200000,
+              "exit_utc_ms": 1784678400000,
+              "pnl": 1.043178,
+              "reason": "time_or_end"
+            }
+          ]
+        },
+        "0.003": {
+          "status": "experimental",
+          "trades": 17,
+          "wins": 8,
+          "losses": 9,
+          "net_eur": 0.9849,
+          "max_drawdown_eur": 5.0183,
+          "halted": false,
+          "worst_trade_eur": -0.983799,
+          "ledger": [
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1772251200000,
+              "exit_utc_ms": 1772251200000,
+              "pnl": -0.983799,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1772265600000,
+              "exit_utc_ms": 1772640000000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1772812800000,
+              "exit_utc_ms": 1773057600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1773460800000,
+              "exit_utc_ms": 1773518400000,
+              "pnl": -0.762099,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1773849600000,
+              "exit_utc_ms": 1774137600000,
+              "pnl": -0.89069,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1774180800000,
+              "exit_utc_ms": 1774785600000,
+              "pnl": 0.675319,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1775808000000,
+              "exit_utc_ms": 1776412800000,
+              "pnl": 0.996801,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1776571200000,
+              "exit_utc_ms": 1777176000000,
+              "pnl": 0.035498,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1777276800000,
+              "exit_utc_ms": 1777881600000,
+              "pnl": 0.061566,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1778155200000,
+              "exit_utc_ms": 1778169600000,
+              "pnl": -0.610301,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1778198400000,
+              "exit_utc_ms": 1778673600000,
+              "pnl": -0.652337,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1778688000000,
+              "exit_utc_ms": 1779048000000,
+              "pnl": -0.718699,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1781755200000,
+              "exit_utc_ms": 1781784000000,
+              "pnl": -0.888451,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1781798400000,
+              "exit_utc_ms": 1782316800000,
+              "pnl": -0.951736,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1783339200000,
+              "exit_utc_ms": 1783468800000,
+              "pnl": -0.650961,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1783483200000,
+              "exit_utc_ms": 1784088000000,
+              "pnl": 1.365624,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1784275200000,
+              "exit_utc_ms": 1784678400000,
+              "pnl": 0.959173,
+              "reason": "time_or_end"
+            }
+          ]
+        }
+      },
+      "holdout": {
+        "0.001": {
+          "status": "experimental",
+          "trades": 21,
+          "wins": 5,
+          "losses": 16,
+          "net_eur": -3.1847,
+          "max_drawdown_eur": 5.278,
+          "halted": false,
+          "worst_trade_eur": -0.967149,
+          "ledger": [
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1784836800000,
+              "exit_utc_ms": 1784894400000,
+              "pnl": -0.396646,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1784908800000,
+              "exit_utc_ms": 1785196800000,
+              "pnl": -0.423322,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1785283200000,
+              "exit_utc_ms": 1785283200000,
+              "pnl": -0.516433,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1785297600000,
+              "exit_utc_ms": 1785355200000,
+              "pnl": -0.520691,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1786089600000,
+              "exit_utc_ms": 1786118400000,
+              "pnl": -0.501651,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1786132800000,
+              "exit_utc_ms": 1786737600000,
+              "pnl": 0.28523,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1786737600000,
+              "exit_utc_ms": 1787169600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1787702400000,
+              "exit_utc_ms": 1788120000000,
+              "pnl": -0.902472,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1788134400000,
+              "exit_utc_ms": 1788652800000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1788796800000,
+              "exit_utc_ms": 1788868800000,
+              "pnl": -0.344562,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1788897600000,
+              "exit_utc_ms": 1789041600000,
+              "pnl": -0.424581,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1789056000000,
+              "exit_utc_ms": 1789560000000,
+              "pnl": -0.638189,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1790222400000,
+              "exit_utc_ms": 1790323200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1790352000000,
+              "exit_utc_ms": 1790956800000,
+              "pnl": 0.476627,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1790971200000,
+              "exit_utc_ms": 1791432000000,
+              "pnl": -0.967149,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1791446400000,
+              "exit_utc_ms": 1791460800000,
+              "pnl": -0.661775,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1791849600000,
+              "exit_utc_ms": 1791849600000,
+              "pnl": -0.812174,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793563200000,
+              "exit_utc_ms": 1793635200000,
+              "pnl": -0.723516,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793649600000,
+              "exit_utc_ms": 1793750400000,
+              "pnl": -0.707358,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1796040000000,
+              "exit_utc_ms": 1796241600000,
+              "pnl": -0.56965,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1796284800000,
+              "exit_utc_ms": 1796284800000,
+              "pnl": -0.83642,
+              "reason": "stop"
+            }
+          ]
+        },
+        "0.003": {
+          "status": "experimental",
+          "trades": 22,
+          "wins": 5,
+          "losses": 17,
+          "net_eur": -5.0543,
+          "max_drawdown_eur": 6.285,
+          "halted": false,
+          "worst_trade_eur": -0.97871,
+          "ledger": [
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1784836800000,
+              "exit_utc_ms": 1784894400000,
+              "pnl": -0.474904,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1784908800000,
+              "exit_utc_ms": 1785196800000,
+              "pnl": -0.501473,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1785283200000,
+              "exit_utc_ms": 1785283200000,
+              "pnl": -0.594212,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1785297600000,
+              "exit_utc_ms": 1785355200000,
+              "pnl": -0.598453,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1786089600000,
+              "exit_utc_ms": 1786118400000,
+              "pnl": -0.579489,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1786132800000,
+              "exit_utc_ms": 1786737600000,
+              "pnl": 0.204251,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1786737600000,
+              "exit_utc_ms": 1787169600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1787702400000,
+              "exit_utc_ms": 1788120000000,
+              "pnl": -0.97871,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1788134400000,
+              "exit_utc_ms": 1788652800000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1788796800000,
+              "exit_utc_ms": 1788868800000,
+              "pnl": -0.423027,
+              "reason": "stop"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1788897600000,
+              "exit_utc_ms": 1789041600000,
+              "pnl": -0.502726,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1789056000000,
+              "exit_utc_ms": 1789560000000,
+              "pnl": -0.715482,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1790251200000,
+              "exit_utc_ms": 1790323200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "BTC-EUR",
+              "entry_utc_ms": 1790352000000,
+              "exit_utc_ms": 1790956800000,
+              "pnl": 0.394884,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1791302400000,
+              "exit_utc_ms": 1791331200000,
+              "pnl": -0.892936,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1791345600000,
+              "exit_utc_ms": 1791374400000,
+              "pnl": -0.608109,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1791388800000,
+              "exit_utc_ms": 1791446400000,
+              "pnl": -0.750206,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1791849600000,
+              "exit_utc_ms": 1791849600000,
+              "pnl": -0.888772,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793563200000,
+              "exit_utc_ms": 1793635200000,
+              "pnl": -0.800468,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793649600000,
+              "exit_utc_ms": 1793750400000,
+              "pnl": -0.784374,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1796040000000,
+              "exit_utc_ms": 1796241600000,
+              "pnl": -0.647217,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1796284800000,
+              "exit_utc_ms": 1796284800000,
+              "pnl": -0.912922,
+              "reason": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "relative_strength": {
+      "development": {
+        "0.001": {
+          "status": "experimental",
+          "trades": 15,
+          "wins": 2,
+          "losses": 13,
+          "net_eur": -7.4209,
+          "max_drawdown_eur": 10.6058,
+          "halted": true,
+          "worst_trade_eur": -0.990494,
+          "ledger": [
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1735790400000,
+              "exit_utc_ms": 1735905600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1735920000000,
+              "exit_utc_ms": 1736251200000,
+              "pnl": -0.815149,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1736611200000,
+              "exit_utc_ms": 1736870400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "KAIA-EUR",
+              "entry_utc_ms": 1737187200000,
+              "exit_utc_ms": 1737216000000,
+              "pnl": -0.902371,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1737259200000,
+              "exit_utc_ms": 1737273600000,
+              "pnl": -0.789683,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1737864000000,
+              "exit_utc_ms": 1737936000000,
+              "pnl": -0.928856,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1738353600000,
+              "exit_utc_ms": 1738425600000,
+              "pnl": -0.779365,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1739520000000,
+              "exit_utc_ms": 1739664000000,
+              "pnl": -0.984484,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1739707200000,
+              "exit_utc_ms": 1739764800000,
+              "pnl": -0.98552,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1739966400000,
+              "exit_utc_ms": 1740153600000,
+              "pnl": -0.990494,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1740211200000,
+              "exit_utc_ms": 1740340800000,
+              "pnl": -0.82978,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1740355200000,
+              "exit_utc_ms": 1740355200000,
+              "pnl": -0.72995,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1740974400000,
+              "exit_utc_ms": 1740988800000,
+              "pnl": -0.9476,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1742068800000,
+              "exit_utc_ms": 1742112000000,
+              "pnl": -0.884399,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1742184000000,
+              "exit_utc_ms": 1742256000000,
+              "pnl": -0.853257,
+              "reason": "stop"
+            }
+          ]
+        },
+        "0.003": {
+          "status": "experimental",
+          "trades": 18,
+          "wins": 3,
+          "losses": 15,
+          "net_eur": -7.8613,
+          "max_drawdown_eur": 10.0873,
+          "halted": true,
+          "worst_trade_eur": -0.99186,
+          "ledger": [
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1735790400000,
+              "exit_utc_ms": 1735920000000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1735963200000,
+              "exit_utc_ms": 1736035200000,
+              "pnl": -0.99186,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1736049600000,
+              "exit_utc_ms": 1736251200000,
+              "pnl": -0.813221,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1736611200000,
+              "exit_utc_ms": 1736870400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "KAIA-EUR",
+              "entry_utc_ms": 1737187200000,
+              "exit_utc_ms": 1737216000000,
+              "pnl": -0.978609,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1737259200000,
+              "exit_utc_ms": 1737273600000,
+              "pnl": -0.866371,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1737878400000,
+              "exit_utc_ms": 1737936000000,
+              "pnl": -0.942492,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1738353600000,
+              "exit_utc_ms": 1738425600000,
+              "pnl": -0.856095,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1739577600000,
+              "exit_utc_ms": 1739649600000,
+              "pnl": -0.921186,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1739736000000,
+              "exit_utc_ms": 1739808000000,
+              "pnl": -0.960021,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1740052800000,
+              "exit_utc_ms": 1740153600000,
+              "pnl": -0.729128,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1740211200000,
+              "exit_utc_ms": 1740340800000,
+              "pnl": -0.906308,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1740355200000,
+              "exit_utc_ms": 1740355200000,
+              "pnl": -0.806876,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1742068800000,
+              "exit_utc_ms": 1742112000000,
+              "pnl": -0.960709,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1742184000000,
+              "exit_utc_ms": 1742256000000,
+              "pnl": -0.929691,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1742328000000,
+              "exit_utc_ms": 1742932800000,
+              "pnl": 1.334445,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1742932800000,
+              "exit_utc_ms": 1742990400000,
+              "pnl": -0.669814,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1743004800000,
+              "exit_utc_ms": 1743134400000,
+              "pnl": -0.863356,
+              "reason": "stop"
+            }
+          ]
+        }
+      },
+      "validation": {
+        "0.001": {
+          "status": "experimental",
+          "trades": 33,
+          "wins": 9,
+          "losses": 24,
+          "net_eur": 0.7612,
+          "max_drawdown_eur": 6.3415,
+          "halted": false,
+          "worst_trade_eur": -0.988003,
+          "ledger": [
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1772064000000,
+              "exit_utc_ms": 1772179200000,
+              "pnl": -0.911786,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1772337600000,
+              "exit_utc_ms": 1772380800000,
+              "pnl": -0.988003,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1772424000000,
+              "exit_utc_ms": 1773028800000,
+              "pnl": -0.002852,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1773057600000,
+              "exit_utc_ms": 1773086400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1773172800000,
+              "exit_utc_ms": 1773619200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1773633600000,
+              "exit_utc_ms": 1773835200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1773878400000,
+              "exit_utc_ms": 1773921600000,
+              "pnl": -0.836302,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1774051200000,
+              "exit_utc_ms": 1774123200000,
+              "pnl": -0.517265,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1774454400000,
+              "exit_utc_ms": 1774512000000,
+              "pnl": -0.84524,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1774713600000,
+              "exit_utc_ms": 1774785600000,
+              "pnl": -0.805322,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1775520000000,
+              "exit_utc_ms": 1776110400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1776124800000,
+              "exit_utc_ms": 1776585600000,
+              "pnl": -0.813592,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1776600000000,
+              "exit_utc_ms": 1776628800000,
+              "pnl": -0.633533,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1776700800000,
+              "exit_utc_ms": 1777291200000,
+              "pnl": -0.625473,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1777320000000,
+              "exit_utc_ms": 1777392000000,
+              "pnl": -0.971923,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1777449600000,
+              "exit_utc_ms": 1777464000000,
+              "pnl": -0.39637,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1777982400000,
+              "exit_utc_ms": 1777996800000,
+              "pnl": -0.861349,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1778025600000,
+              "exit_utc_ms": 1778256000000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1778270400000,
+              "exit_utc_ms": 1778371200000,
+              "pnl": -0.91653,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1778385600000,
+              "exit_utc_ms": 1778673600000,
+              "pnl": -0.605887,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1778774400000,
+              "exit_utc_ms": 1778817600000,
+              "pnl": -0.799769,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1778832000000,
+              "exit_utc_ms": 1778904000000,
+              "pnl": -0.712955,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1779264000000,
+              "exit_utc_ms": 1779307200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1779465600000,
+              "exit_utc_ms": 1779465600000,
+              "pnl": -0.686752,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1781496000000,
+              "exit_utc_ms": 1781582400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1781596800000,
+              "exit_utc_ms": 1781611200000,
+              "pnl": -0.504741,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1781625600000,
+              "exit_utc_ms": 1781784000000,
+              "pnl": -0.810027,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1781884800000,
+              "exit_utc_ms": 1782201600000,
+              "pnl": -0.545896,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1782748800000,
+              "exit_utc_ms": 1782979200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1783008000000,
+              "exit_utc_ms": 1783497600000,
+              "pnl": -0.921576,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1783713600000,
+              "exit_utc_ms": 1783958400000,
+              "pnl": -0.53789,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1784030400000,
+              "exit_utc_ms": 1784635200000,
+              "pnl": 1.356239,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1784635200000,
+              "exit_utc_ms": 1784678400000,
+              "pnl": -0.344036,
+              "reason": "time_or_end"
+            }
+          ]
+        },
+        "0.003": {
+          "status": "experimental",
+          "trades": 31,
+          "wins": 8,
+          "losses": 23,
+          "net_eur": -1.7463,
+          "max_drawdown_eur": 7.4821,
+          "halted": false,
+          "worst_trade_eur": -0.997738,
+          "ledger": [
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1772064000000,
+              "exit_utc_ms": 1772179200000,
+              "pnl": -0.987987,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1772337600000,
+              "exit_utc_ms": 1772395200000,
+              "pnl": -0.888386,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1772424000000,
+              "exit_utc_ms": 1773028800000,
+              "pnl": -0.019598,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1773057600000,
+              "exit_utc_ms": 1773086400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1773172800000,
+              "exit_utc_ms": 1773619200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1773633600000,
+              "exit_utc_ms": 1773835200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1773878400000,
+              "exit_utc_ms": 1773921600000,
+              "pnl": -0.912804,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1774051200000,
+              "exit_utc_ms": 1774123200000,
+              "pnl": -0.59504,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1774454400000,
+              "exit_utc_ms": 1774512000000,
+              "pnl": -0.921706,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1774713600000,
+              "exit_utc_ms": 1774785600000,
+              "pnl": -0.881948,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1775520000000,
+              "exit_utc_ms": 1776110400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1776124800000,
+              "exit_utc_ms": 1776585600000,
+              "pnl": -0.890184,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1776600000000,
+              "exit_utc_ms": 1776628800000,
+              "pnl": -0.710845,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1776700800000,
+              "exit_utc_ms": 1777291200000,
+              "pnl": -0.702817,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1777449600000,
+              "exit_utc_ms": 1777464000000,
+              "pnl": -0.474628,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1777982400000,
+              "exit_utc_ms": 1777996800000,
+              "pnl": -0.937751,
+              "reason": "stop"
+            },
+            {
+              "market": "ALGO-EUR",
+              "entry_utc_ms": 1778025600000,
+              "exit_utc_ms": 1778270400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1778284800000,
+              "exit_utc_ms": 1778371200000,
+              "pnl": -0.851502,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1778385600000,
+              "exit_utc_ms": 1778673600000,
+              "pnl": -0.683309,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1778774400000,
+              "exit_utc_ms": 1778817600000,
+              "pnl": -0.876416,
+              "reason": "stop"
+            },
+            {
+              "market": "XRP-EUR",
+              "entry_utc_ms": 1778832000000,
+              "exit_utc_ms": 1778904000000,
+              "pnl": -0.789949,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1779465600000,
+              "exit_utc_ms": 1779465600000,
+              "pnl": -0.763851,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1781496000000,
+              "exit_utc_ms": 1781582400000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1781596800000,
+              "exit_utc_ms": 1781611200000,
+              "pnl": -0.582566,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1781625600000,
+              "exit_utc_ms": 1781784000000,
+              "pnl": -0.886634,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1781884800000,
+              "exit_utc_ms": 1782201600000,
+              "pnl": -0.623557,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1782748800000,
+              "exit_utc_ms": 1782979200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1783008000000,
+              "exit_utc_ms": 1783497600000,
+              "pnl": -0.997738,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1783713600000,
+              "exit_utc_ms": 1783958400000,
+              "pnl": -0.615583,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1784030400000,
+              "exit_utc_ms": 1784635200000,
+              "pnl": 1.270984,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1784635200000,
+              "exit_utc_ms": 1784678400000,
+              "pnl": -0.422503,
+              "reason": "time_or_end"
+            }
+          ]
+        }
+      },
+      "holdout": {
+        "0.001": {
+          "status": "experimental",
+          "trades": 26,
+          "wins": 6,
+          "losses": 20,
+          "net_eur": -7.285,
+          "max_drawdown_eur": 8.5781,
+          "halted": false,
+          "worst_trade_eur": -0.975069,
+          "ledger": [
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1784707200000,
+              "exit_utc_ms": 1784894400000,
+              "pnl": -0.568023,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1785038400000,
+              "exit_utc_ms": 1785196800000,
+              "pnl": -0.423692,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1785312000000,
+              "exit_utc_ms": 1785355200000,
+              "pnl": -0.672988,
+              "reason": "stop"
+            },
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1785859200000,
+              "exit_utc_ms": 1786248000000,
+              "pnl": -0.805537,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1786262400000,
+              "exit_utc_ms": 1786363200000,
+              "pnl": -0.316477,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1786377600000,
+              "exit_utc_ms": 1786910400000,
+              "pnl": -0.595604,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1786924800000,
+              "exit_utc_ms": 1787169600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1787428800000,
+              "exit_utc_ms": 1788033600000,
+              "pnl": 0.200402,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1788033600000,
+              "exit_utc_ms": 1788120000000,
+              "pnl": -0.808841,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1788192000000,
+              "exit_utc_ms": 1788796800000,
+              "pnl": 0.568249,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1788796800000,
+              "exit_utc_ms": 1788984000000,
+              "pnl": -0.964542,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1789142400000,
+              "exit_utc_ms": 1789473600000,
+              "pnl": -0.745894,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1789876800000,
+              "exit_utc_ms": 1790323200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1790337600000,
+              "exit_utc_ms": 1790640000000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1790668800000,
+              "exit_utc_ms": 1791273600000,
+              "pnl": 0.167527,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1791273600000,
+              "exit_utc_ms": 1791331200000,
+              "pnl": -0.919748,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1791720000000,
+              "exit_utc_ms": 1791835200000,
+              "pnl": -0.975069,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793232000000,
+              "exit_utc_ms": 1793232000000,
+              "pnl": -0.680486,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793520000000,
+              "exit_utc_ms": 1793635200000,
+              "pnl": -0.874993,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793721600000,
+              "exit_utc_ms": 1793750400000,
+              "pnl": -0.777124,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793793600000,
+              "exit_utc_ms": 1793865600000,
+              "pnl": -0.971222,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1795838400000,
+              "exit_utc_ms": 1795939200000,
+              "pnl": -0.740285,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1795968000000,
+              "exit_utc_ms": 1795982400000,
+              "pnl": -0.69638,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1795996800000,
+              "exit_utc_ms": 1796241600000,
+              "pnl": -0.633836,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1796270400000,
+              "exit_utc_ms": 1796270400000,
+              "pnl": -0.785094,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1797206400000,
+              "exit_utc_ms": 1797292800000,
+              "pnl": -0.265385,
+              "reason": "time_or_end"
+            }
+          ]
+        },
+        "0.003": {
+          "status": "experimental",
+          "trades": 25,
+          "wins": 5,
+          "losses": 20,
+          "net_eur": -10.0912,
+          "max_drawdown_eur": 10.3482,
+          "halted": true,
+          "worst_trade_eur": -0.995917,
+          "ledger": [
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1784707200000,
+              "exit_utc_ms": 1784894400000,
+              "pnl": -0.645596,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1785038400000,
+              "exit_utc_ms": 1785196800000,
+              "pnl": -0.501841,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1785312000000,
+              "exit_utc_ms": 1785355200000,
+              "pnl": -0.750142,
+              "reason": "stop"
+            },
+            {
+              "market": "ENA-EUR",
+              "entry_utc_ms": 1785859200000,
+              "exit_utc_ms": 1786248000000,
+              "pnl": -0.882162,
+              "reason": "stop"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1786262400000,
+              "exit_utc_ms": 1786363200000,
+              "pnl": -0.395054,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1786377600000,
+              "exit_utc_ms": 1786910400000,
+              "pnl": -0.673067,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1786924800000,
+              "exit_utc_ms": 1787169600000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "ETH-EUR",
+              "entry_utc_ms": 1787457600000,
+              "exit_utc_ms": 1788062400000,
+              "pnl": 0.381672,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1788062400000,
+              "exit_utc_ms": 1788120000000,
+              "pnl": -0.773111,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1788192000000,
+              "exit_utc_ms": 1788796800000,
+              "pnl": 0.48614,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1788811200000,
+              "exit_utc_ms": 1788984000000,
+              "pnl": -0.776193,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1789142400000,
+              "exit_utc_ms": 1789473600000,
+              "pnl": -0.822757,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1789876800000,
+              "exit_utc_ms": 1790323200000,
+              "pnl": 2.0,
+              "reason": "target"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1790337600000,
+              "exit_utc_ms": 1790640000000,
+              "pnl": -0.821106,
+              "reason": "stop"
+            },
+            {
+              "market": "SOL-EUR",
+              "entry_utc_ms": 1790668800000,
+              "exit_utc_ms": 1791273600000,
+              "pnl": 0.087018,
+              "reason": "time_or_end"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1791273600000,
+              "exit_utc_ms": 1791331200000,
+              "pnl": -0.995917,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1791734400000,
+              "exit_utc_ms": 1791820800000,
+              "pnl": -0.905753,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793232000000,
+              "exit_utc_ms": 1793232000000,
+              "pnl": -0.75761,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793520000000,
+              "exit_utc_ms": 1793635200000,
+              "pnl": -0.951341,
+              "reason": "stop"
+            },
+            {
+              "market": "HYPE-EUR",
+              "entry_utc_ms": 1793721600000,
+              "exit_utc_ms": 1793750400000,
+              "pnl": -0.853863,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1795838400000,
+              "exit_utc_ms": 1795939200000,
+              "pnl": -0.81717,
+              "reason": "stop"
+            },
+            {
+              "market": "LINK-EUR",
+              "entry_utc_ms": 1795968000000,
+              "exit_utc_ms": 1795982400000,
+              "pnl": -0.773441,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1795996800000,
+              "exit_utc_ms": 1796241600000,
+              "pnl": -0.711146,
+              "reason": "stop"
+            },
+            {
+              "market": "DOT-EUR",
+              "entry_utc_ms": 1796270400000,
+              "exit_utc_ms": 1796270400000,
+              "pnl": -0.8618,
+              "reason": "stop"
+            },
+            {
+              "market": "LTC-EUR",
+              "entry_utc_ms": 1797220800000,
+              "exit_utc_ms": 1797292800000,
+              "pnl": -0.376946,
+              "reason": "time_or_end"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Current watchlist: survivorship and selection bias. No historical spread/order book or delisted assets. Fixed exploratory rules, no tuning. Chronological segments reset capital; not a continuous equity curve. OHLC fills are approximations; stop first on ambiguous candles, gaps can exceed risk. No taxes. Not an entry signal. Holdout is no longer unseen after first inspection. No empirical edge established."
+  ]
+}
