@@ -7,11 +7,11 @@ on:
     branches: [main]
     paths:
       - 'research_v3.py'
-      - '.github/workflows/research_v3.yml'
 permissions:
   contents: write
 concurrency:
   group: bitvavo-market-data
+  queue: max
   cancel-in-progress: false
 jobs:
   experiment:

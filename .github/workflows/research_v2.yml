@@ -5,11 +5,11 @@ on:
     branches: [main]
     paths:
       - 'research_v2.py'
-      - '.github/workflows/research_v2.yml'
 permissions:
   contents: write
 concurrency:
   group: bitvavo-market-data
+  queue: max
   cancel-in-progress: false
 jobs:
   research:
