@@ -1,0 +1,41 @@
+name: Prospective validation audit
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - prospective_audit.py
+      - .github/workflows/prospective_audit.yml
+permissions:
+  contents: write
+concurrency:
+  group: bitvavo-market-data
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test audit rules
+        run: python prospective_audit.py --test
+      - name: Audit prospective paper record
+        run: python prospective_audit.py
+      - name: Publish audit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add prospective_audit.json prospective_audit.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'Record prospective validation audit'
+            git push
+          fi
