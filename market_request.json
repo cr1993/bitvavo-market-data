@@ -1,5 +1,5 @@
 {
-  "purpose": "public market data refresh",
-  "requested_utc": "2026-12-16T01:16:00Z",
-  "request_id": "market-review-20261216-0216-berlin"
+  "request_id": "technical-review-20261216T031223Z",
+  "requested_utc": "2026-12-16T03:12:23Z",
+  "purpose": "public market data refresh"
 }
