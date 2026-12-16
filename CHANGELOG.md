@@ -11,3 +11,9 @@
 - El usuario exige datos del momento de cada revisión. El snapshot horario deja de ser suficiente para cotizaciones operativas.
 - Se añade control provisional de captura en la misma solicitud y antigüedad máxima de 60 s al validar; no se modifica estrategia ni riesgo.
 - Acceso bajo demanda pendiente de implementación y prueba: REST web inaccesible y sin acción de lanzamiento de workflows en el conector actual. No se altera el colector ni se afirma acceso en directo.
+
+## 2026-12-16 — Cotizaciones bajo demanda v1.2
+- Se identifica el mecanismo preexistente market_request.json -> escaneo completo.
+- Se añade live_quotes.py, live_request.json y workflow independiente para una consulta pública getTicker24h con bid/ask, timestamps y validación; no modifica el colector histórico.
+- Prueba real: 417 pares válidos, dos inválidos, lista completa; captura 02:10:14.435 UTC. El resultado corresponde al primer commit de prueba. Latencia y repetibilidad sujetas a GitHub Actions; verificar cada solicitud y no usar datos caducados.
+- Se documenta el control por request_id/trigger_sha y el límite de 60 segundos al consumir. Sin cambios en estrategia ni riesgos.
