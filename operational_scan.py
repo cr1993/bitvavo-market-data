@@ -18,6 +18,10 @@ MIN_VOL=250000
 MAX_SPREAD_PCT=.3
 MAX_ATR_PCT=4.
 TF=('1h','4h','1d')
+# Operational watchlist extension only; preserve frozen research dependencies.
+EXTRA_WATCH=('BNB',)
+def operational_watchlist():
+    return list(dict.fromkeys([*c.WATCH,*EXTRA_WATCH]))
 STABLES={'EURC-EUR','USDC-EUR','USDT-EUR','DAI-EUR','EURI-EUR','PYUSD-EUR'}
 def ms(s): return int(datetime.fromisoformat(s).timestamp()*1000)
 def fresh(stamp,now,limit):
@@ -89,6 +93,7 @@ def execute():
               'event':os.environ.get('GITHUB_EVENT_NAME'),'started_utc':c.iso(started)}
     report=None
     try:
+        c.WATCH=operational_watchlist()
         report=c.collect()
         rows=screen(report,c.now_ms())
         # Fresh second observation only for those passing the preliminary screen.
@@ -131,6 +136,11 @@ def execute():
     print(result['status'],result.get('candidates'),flush=True)
 
 class Tests(unittest.TestCase):
+    def test_watchlist_bnb(self):
+        watch=operational_watchlist()
+        self.assertIn('BNB',watch)
+        self.assertTrue(set(c.WATCH).issubset(watch))
+        self.assertEqual(len(watch),len(set(watch)))
     def test_depth(self):
         self.assertAlmostEqual(vwap([[10,1],[11,2]],21,'ask'),10.5)
         self.assertAlmostEqual(vwap([[9,1],[8,2]],2,'bid'),8.5)
