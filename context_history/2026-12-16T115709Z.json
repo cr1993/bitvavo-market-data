@@ -1,0 +1,628 @@
+{
+  "schema_version": 1,
+  "status": "partial",
+  "started_utc": "2026-12-16T11:57:05.728629+00:00",
+  "finished_utc": "2026-12-16T11:57:09.461791+00:00",
+  "groups": {
+    "defi_global": {
+      "status": "ok",
+      "retrieved_utc": "2026-12-16T11:57:05.907165+00:00",
+      "data": {
+        "source": "https://api.llama.fi/v2/historicalChainTvl",
+        "global_tvl": {
+          "date_utc": "2026-12-15T00:00:00+00:00",
+          "value_usd": 57471682862.0,
+          "change_pct": {
+            "1": -2.89950028368402,
+            "7": -2.3230830823712245,
+            "30": -17.62371065267979
+          }
+        }
+      }
+    },
+    "defi_chains": {
+      "status": "ok",
+      "retrieved_utc": "2026-12-16T11:57:08.634047+00:00",
+      "data": {
+        "chains": {
+          "Ethereum": {
+            "source": "https://api.llama.fi/v2/historicalChainTvl/Ethereum",
+            "date_utc": "2026-12-15T00:00:00+00:00",
+            "value_usd": 30839412040.0,
+            "change_pct": {
+              "1": -4.040619187960736,
+              "7": -4.459859142104472,
+              "30": -16.17844974029512
+            }
+          },
+          "Solana": {
+            "source": "https://api.llama.fi/v2/historicalChainTvl/Solana",
+            "date_utc": "2026-12-15T00:00:00+00:00",
+            "value_usd": 3899434042.0,
+            "change_pct": {
+              "1": -2.67983847140566,
+              "7": -5.098373757111063,
+              "30": -16.54557679820835
+            }
+          },
+          "Hyperliquid L1": {
+            "source": "https://api.llama.fi/v2/historicalChainTvl/Hyperliquid%20L1",
+            "date_utc": "2026-12-15T00:00:00+00:00",
+            "value_usd": 2192139245.0,
+            "change_pct": {
+              "1": -0.24964294848527357,
+              "7": 2.3772751804287395,
+              "30": 2.5846168343302
+            }
+          },
+          "Bitcoin": {
+            "source": "https://api.llama.fi/v2/historicalChainTvl/Bitcoin",
+            "date_utc": "2026-12-15T00:00:00+00:00",
+            "value_usd": 538084148.0,
+            "change_pct": {
+              "1": -3.9802946413538987,
+              "7": -8.055581455733607,
+              "30": -83.012459387327
+            }
+          },
+          "Arbitrum": {
+            "source": "https://api.llama.fi/v2/historicalChainTvl/Arbitrum",
+            "date_utc": "2026-12-15T00:00:00+00:00",
+            "value_usd": 1042199656.0,
+            "change_pct": {
+              "1": -2.518333978888465,
+              "7": -0.5266650006834239,
+              "30": -18.13846403614371
+            }
+          },
+          "Starknet": {
+            "source": "https://api.llama.fi/v2/historicalChainTvl/Starknet",
+            "date_utc": "2026-12-15T00:00:00+00:00",
+            "value_usd": 31403360.0,
+            "change_pct": {
+              "1": 1.20791289006561,
+              "7": -5.913534561751388,
+              "30": 9.729091786321465
+            }
+          }
+        },
+        "errors": {}
+      }
+    },
+    "stablecoins": {
+      "status": "ok",
+      "retrieved_utc": "2026-12-16T11:57:05.949118+00:00",
+      "data": {
+        "source": "https://stablecoins.llama.fi/stablecoincharts/all",
+        "usd_pegged_stablecoin_cap": {
+          "date_utc": "2026-12-15T00:00:00+00:00",
+          "value_usd": 280688207099.0,
+          "change_pct": {
+            "1": -0.1322767050395357,
+            "7": 0.4646823676580425,
+            "30": -1.9427490499605793
+          }
+        }
+      }
+    },
+    "derivatives": {
+      "status": "partial",
+      "retrieved_utc": "2026-12-16T11:57:05.992664+00:00",
+      "data": {
+        "source": "https://api.hyperliquid.xyz/info",
+        "venue": "Hyperliquid default perpetual market",
+        "exchange_timestamp_utc": null,
+        "assets": {
+          "BTC": {
+            "funding_rate_pct_per_hour": -0.00050711,
+            "open_interest_base_units": 45580.45134,
+            "mark_price_usd": 44007.3,
+            "approx_open_interest_usd": 2005872596.2547822,
+            "day_notional_volume_usd": 3545740433.40651,
+            "premium_pct": -0.04678607
+          },
+          "ETH": {
+            "funding_rate_pct_per_hour": 0.00125,
+            "open_interest_base_units": 778547.7259999999,
+            "mark_price_usd": 1376.5,
+            "approx_open_interest_usd": 1071670944.8389999,
+            "day_notional_volume_usd": 733580673.0282203,
+            "premium_pct": -0.028322649999999998
+          },
+          "SOL": {
+            "funding_rate_pct_per_hour": 0.00042581,
+            "open_interest_base_units": 4555181.540000001,
+            "mark_price_usd": 55.39,
+            "approx_open_interest_usd": 252311505.50060007,
+            "day_notional_volume_usd": 136034406.20518014,
+            "premium_pct": -0.034289839999999995
+          },
+          "LTC": {
+            "funding_rate_pct_per_hour": 0.00125,
+            "open_interest_base_units": 322436.9,
+            "mark_price_usd": 41.0874,
+            "approx_open_interest_usd": 13248093.885060001,
+            "day_notional_volume_usd": 10549110.16306,
+            "premium_pct": 0.0
+          },
+          "LINK": {
+            "funding_rate_pct_per_hour": 0.00125,
+            "open_interest_base_units": 2833433.0,
+            "mark_price_usd": 6.953,
+            "approx_open_interest_usd": 19700859.649,
+            "day_notional_volume_usd": 4186093.797679997,
+            "premium_pct": -0.028749260000000002
+          },
+          "XRP": {
+            "funding_rate_pct_per_hour": 0.00016697,
+            "open_interest_base_units": 86747508.0,
+            "mark_price_usd": 0.73655,
+            "approx_open_interest_usd": 63893877.017400004,
+            "day_notional_volume_usd": 55203808.262220025,
+            "premium_pct": -0.03717623
+          },
+          "DOT": {
+            "funding_rate_pct_per_hour": -0.0023841599999999998,
+            "open_interest_base_units": 7334059.0,
+            "mark_price_usd": 0.53938,
+            "approx_open_interest_usd": 3955844.7434199997,
+            "day_notional_volume_usd": 1276675.953484,
+            "premium_pct": -0.07408093
+          },
+          "STRK": {
+            "funding_rate_pct_per_hour": -0.015288469999999998,
+            "open_interest_base_units": 310344220.0,
+            "mark_price_usd": 0.04168,
+            "approx_open_interest_usd": 12935147.0896,
+            "day_notional_volume_usd": 19724342.982338995,
+            "premium_pct": -0.31130268
+          },
+          "ENA": {
+            "funding_rate_pct_per_hour": 0.00125,
+            "open_interest_base_units": 314562412.0,
+            "mark_price_usd": 0.098809,
+            "approx_open_interest_usd": 31081597.367308,
+            "day_notional_volume_usd": 17544874.081249006,
+            "premium_pct": -0.01011664
+          },
+          "ALGO": {
+            "funding_rate_pct_per_hour": 0.00125,
+            "open_interest_base_units": 46776524.0,
+            "mark_price_usd": 0.093885,
+            "approx_open_interest_usd": 4391613.95574,
+            "day_notional_volume_usd": 4339293.478958998,
+            "premium_pct": 0.0
+          },
+          "HYPE": {
+            "funding_rate_pct_per_hour": 0.00074297,
+            "open_interest_base_units": 18517996.599999994,
+            "mark_price_usd": 63.9447,
+            "approx_open_interest_usd": 1184127737.1880195,
+            "day_notional_volume_usd": 397323988.9164705,
+            "premium_pct": -0.08409666
+          }
+        },
+        "missing_assets": [
+          "ICNT",
+          "KAIA"
+        ]
+      }
+    },
+    "tokenomics": {
+      "status": "ok",
+      "retrieved_utc": "2026-12-16T11:57:08.891287+00:00",
+      "data": {
+        "assets": {
+          "BTC": {
+            "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin?quotes=USD",
+            "id": "btc-bitcoin",
+            "observed_utc": "2026-12-16T11:56:05+00:00",
+            "market_cap_usd": 884615230024.0,
+            "circulating_supply": null,
+            "total_supply": 20124391.0,
+            "max_supply": 21000000.0,
+            "circulating_fraction_of_total": null,
+            "unlock_calendar_status": "not_available"
+          },
+          "ETH": {
+            "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum?quotes=USD",
+            "id": "eth-ethereum",
+            "observed_utc": "2026-12-16T11:56:05+00:00",
+            "market_cap_usd": 168098779623.0,
+            "circulating_supply": null,
+            "total_supply": 122308451.0,
+            "max_supply": null,
+            "circulating_fraction_of_total": null,
+            "unlock_calendar_status": "not_available"
+          },
+          "SOL": {
+            "source": "https://api.coinpaprika.com/v1/tickers/sol-solana?quotes=USD",
+            "id": "sol-solana",
+            "observed_utc": "2026-12-16T11:56:05+00:00",
+            "market_cap_usd": 32926201600.0,
+            "circulating_supply": null,
+            "total_supply": 639375250.0,
+            "max_supply": null,
+            "circulating_fraction_of_total": null,
+            "unlock_calendar_status": "not_available"
+          },
+          "XRP": {
+            "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp?quotes=USD",
+            "id": "xrp-xrp",
+            "observed_utc": "2026-12-16T11:53:06+00:00",
+            "market_cap_usd": 46978840811.0,
+            "circulating_supply": null,
+            "total_supply": 99985531706.0,
+            "max_supply": 100000000000.0,
+            "circulating_fraction_of_total": null,
+            "unlock_calendar_status": "not_available"
+          },
+          "LINK": {
+            "source": "https://api.coinpaprika.com/v1/tickers/link-chainlink?quotes=USD",
+            "id": "link-chainlink",
+            "observed_utc": "2026-12-16T11:56:05+00:00",
+            "market_cap_usd": 5322562301.0,
+            "circulating_supply": null,
+            "total_supply": 1000000000.0,
+            "max_supply": 1000000000.0,
+            "circulating_fraction_of_total": null,
+            "unlock_calendar_status": "not_available"
+          },
+          "HYPE": {
+            "source": "https://api.coinpaprika.com/v1/tickers/hype-hyperliquid?quotes=USD",
+            "id": "hype-hyperliquid",
+            "observed_utc": "2026-12-16T11:56:05+00:00",
+            "market_cap_usd": 15188158004.0,
+            "circulating_supply": null,
+            "total_supply": 949669272.0,
+            "max_supply": 1000000000.0,
+            "circulating_fraction_of_total": null,
+            "unlock_calendar_status": "not_available"
+          },
+          "LTC": {
+            "source": "https://api.coinpaprika.com/v1/tickers/ltc-litecoin?quotes=USD",
+            "id": "ltc-litecoin",
+            "observed_utc": "2026-12-16T11:56:05+00:00",
+            "market_cap_usd": 3100382194.0,
+            "circulating_supply": null,
+            "total_supply": 77940963.0,
+            "max_supply": 84000000.0,
+            "circulating_fraction_of_total": null,
+            "unlock_calendar_status": "not_available"
+          },
+          "ALGO": {
+            "source": "https://api.coinpaprika.com/v1/tickers/algo-algorand?quotes=USD",
+            "id": "algo-algorand",
+            "observed_utc": "2026-12-16T11:54:05+00:00",
+            "market_cap_usd": 853668562.0,
+            "circulating_supply": null,
+            "total_supply": 10000000000.0,
+            "max_supply": 10000000000.0,
+            "circulating_fraction_of_total": null,
+            "unlock_calendar_status": "not_available"
+          },
+          "ENA": {
+            "source": "https://api.coinpaprika.com/v1/tickers/ena-ethena?quotes=USD",
+            "id": "ena-ethena",
+            "observed_utc": "2026-12-16T11:51:05+00:00",
+            "market_cap_usd": 1337301662.0,
+            "circulating_supply": null,
+            "total_supply": 15000000000.0,
+            "max_supply": null,
+            "circulating_fraction_of_total": null,
+            "unlock_calendar_status": "not_available"
+          },
+          "KAIA": {
+            "source": "https://api.coinpaprika.com/v1/tickers/kaia-kaia?quotes=USD",
+            "id": "kaia-kaia",
+            "observed_utc": "2026-12-16T11:56:05+00:00",
+            "market_cap_usd": 186429592.0,
+            "circulating_supply": null,
+            "total_supply": 6491201713.0,
+            "max_supply": null,
+            "circulating_fraction_of_total": null,
+            "unlock_calendar_status": "not_available"
+          },
+          "DOT": {
+            "source": "https://api.coinpaprika.com/v1/tickers/dot-polkadot?quotes=USD",
+            "id": "dot-polkadot",
+            "observed_utc": "2026-12-16T11:54:05+00:00",
+            "market_cap_usd": 926967594.0,
+            "circulating_supply": null,
+            "total_supply": 1716963240.0,
+            "max_supply": null,
+            "circulating_fraction_of_total": null,
+            "unlock_calendar_status": "not_available"
+          },
+          "STRK": {
+            "source": "https://api.coinpaprika.com/v1/tickers/strk-starknet?quotes=USD",
+            "id": "strk-starknet",
+            "observed_utc": "2026-12-16T11:52:05+00:00",
+            "market_cap_usd": 334916940.0,
+            "circulating_supply": null,
+            "total_supply": 10000000000.0,
+            "max_supply": 10000000000.0,
+            "circulating_fraction_of_total": null,
+            "unlock_calendar_status": "not_available"
+          },
+          "ICNT": {
+            "source": "https://api.coinpaprika.com/v1/tickers/icnt-impossible-cloud-network?quotes=USD",
+            "id": "icnt-impossible-cloud-network",
+            "observed_utc": "2026-12-16T11:56:05+00:00",
+            "market_cap_usd": 71448336.0,
+            "circulating_supply": null,
+            "total_supply": 700000000.0,
+            "max_supply": 700000000.0,
+            "circulating_fraction_of_total": null,
+            "unlock_calendar_status": "not_available"
+          }
+        },
+        "errors": {},
+        "note": "No unlock dates inferred from supply."
+      }
+    },
+    "project_event_leads": {
+      "status": "ok",
+      "retrieved_utc": "2026-12-16T11:57:09.461259+00:00",
+      "data": {
+        "assets": {
+          "BTC": {
+            "source": "https://api.coinpaprika.com/v1/coins/btc-bitcoin/events",
+            "coin_id": "btc-bitcoin",
+            "events": [],
+            "rejected_items": 0,
+            "coverage": "unknown; empty list does not prove absence"
+          },
+          "ETH": {
+            "source": "https://api.coinpaprika.com/v1/coins/eth-ethereum/events",
+            "coin_id": "eth-ethereum",
+            "events": [],
+            "rejected_items": 0,
+            "coverage": "unknown; empty list does not prove absence"
+          },
+          "SOL": {
+            "source": "https://api.coinpaprika.com/v1/coins/sol-solana/events",
+            "coin_id": "sol-solana",
+            "events": [],
+            "rejected_items": 0,
+            "coverage": "unknown; empty list does not prove absence"
+          },
+          "XRP": {
+            "source": "https://api.coinpaprika.com/v1/coins/xrp-xrp/events",
+            "coin_id": "xrp-xrp",
+            "events": [],
+            "rejected_items": 0,
+            "coverage": "unknown; empty list does not prove absence"
+          },
+          "LINK": {
+            "source": "https://api.coinpaprika.com/v1/coins/link-chainlink/events",
+            "coin_id": "link-chainlink",
+            "events": [],
+            "rejected_items": 0,
+            "coverage": "unknown; empty list does not prove absence"
+          },
+          "HYPE": {
+            "source": "https://api.coinpaprika.com/v1/coins/hype-hyperliquid/events",
+            "coin_id": "hype-hyperliquid",
+            "events": [],
+            "rejected_items": 0,
+            "coverage": "unknown; empty list does not prove absence"
+          },
+          "LTC": {
+            "source": "https://api.coinpaprika.com/v1/coins/ltc-litecoin/events",
+            "coin_id": "ltc-litecoin",
+            "events": [],
+            "rejected_items": 0,
+            "coverage": "unknown; empty list does not prove absence"
+          },
+          "ALGO": {
+            "source": "https://api.coinpaprika.com/v1/coins/algo-algorand/events",
+            "coin_id": "algo-algorand",
+            "events": [],
+            "rejected_items": 0,
+            "coverage": "unknown; empty list does not prove absence"
+          },
+          "ENA": {
+            "source": "https://api.coinpaprika.com/v1/coins/ena-ethena/events",
+            "coin_id": "ena-ethena",
+            "events": [],
+            "rejected_items": 0,
+            "coverage": "unknown; empty list does not prove absence"
+          },
+          "KAIA": {
+            "source": "https://api.coinpaprika.com/v1/coins/kaia-kaia/events",
+            "coin_id": "kaia-kaia",
+            "events": [],
+            "rejected_items": 0,
+            "coverage": "unknown; empty list does not prove absence"
+          },
+          "DOT": {
+            "source": "https://api.coinpaprika.com/v1/coins/dot-polkadot/events",
+            "coin_id": "dot-polkadot",
+            "events": [],
+            "rejected_items": 0,
+            "coverage": "unknown; empty list does not prove absence"
+          },
+          "STRK": {
+            "source": "https://api.coinpaprika.com/v1/coins/strk-starknet/events",
+            "coin_id": "strk-starknet",
+            "events": [],
+            "rejected_items": 0,
+            "coverage": "unknown; empty list does not prove absence"
+          },
+          "ICNT": {
+            "source": "https://api.coinpaprika.com/v1/coins/icnt-impossible-cloud-network/events",
+            "coin_id": "icnt-impossible-cloud-network",
+            "events": [],
+            "rejected_items": 0,
+            "coverage": "unknown; empty list does not prove absence"
+          }
+        },
+        "errors": {},
+        "note": "Verify each source link against the original project; event date may be approximate."
+      }
+    },
+    "fed_monetary": {
+      "status": "ok",
+      "retrieved_utc": "2026-12-16T11:57:05.993657+00:00",
+      "data": {
+        "source": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+        "items": [
+          {
+            "title": "Federal Reserve issues FOMC statement",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+            "published_utc": "2026-12-09T19:00:00+00:00"
+          },
+          {
+            "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+            "published_utc": "2026-12-09T19:00:00+00:00"
+          },
+          {
+            "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+            "published_utc": "2026-11-24T19:00:00+00:00"
+          },
+          {
+            "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+            "published_utc": "2026-11-18T19:00:00+00:00"
+          },
+          {
+            "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+            "published_utc": "2026-11-12T17:45:00+00:00"
+          },
+          {
+            "title": "Federal Reserve issues FOMC statement",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+            "published_utc": "2026-10-28T18:00:00+00:00"
+          },
+          {
+            "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+            "published_utc": "2026-10-13T18:00:00+00:00"
+          },
+          {
+            "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+            "published_utc": "2026-10-07T18:00:00+00:00"
+          },
+          {
+            "title": "Federal Reserve issues FOMC statement",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+            "published_utc": "2026-09-16T18:00:00+00:00"
+          },
+          {
+            "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
+            "published_utc": "2026-09-16T18:00:00+00:00"
+          },
+          {
+            "title": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
+            "published_utc": "2026-08-25T18:00:00+00:00"
+          },
+          {
+            "title": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
+            "published_utc": "2026-08-19T18:00:00+00:00"
+          }
+        ],
+        "latest_publication_utc": "2026-12-09T19:00:00+00:00",
+        "rejected_items": 0,
+        "note": "Publication date, not event date; open source article to verify relevance."
+      }
+    },
+    "ecb_press": {
+      "status": "ok",
+      "retrieved_utc": "2026-12-16T11:57:06.458508+00:00",
+      "data": {
+        "source": "https://www.ecb.europa.eu/rss/press.html",
+        "items": [
+          {
+            "title": "ECB selects design for new euro banknotes",
+            "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+            "published_utc": "2026-12-14T16:40:00+00:00"
+          },
+          {
+            "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+            "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+            "published_utc": "2026-12-14T15:00:00+00:00"
+          },
+          {
+            "title": "Frank Elderson: Interview with Milano Finanza",
+            "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+            "published_utc": "2026-12-10T07:00:00+00:00"
+          },
+          {
+            "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+            "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+            "published_utc": "2026-12-09T17:30:00+00:00"
+          },
+          {
+            "title": "Philip R. Lane: Interview with Le Monde",
+            "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+            "published_utc": "2026-12-08T07:30:00+00:00"
+          },
+          {
+            "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+            "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+            "published_utc": "2026-12-04T13:00:00+00:00"
+          },
+          {
+            "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+            "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+            "published_utc": "2026-12-04T08:15:00+00:00"
+          },
+          {
+            "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+            "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+            "published_utc": "2026-12-02T17:30:00+00:00"
+          },
+          {
+            "title": "Philip R. Lane: Interview with Die Zeit",
+            "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+            "published_utc": "2026-12-02T16:00:00+00:00"
+          },
+          {
+            "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+            "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+            "published_utc": "2026-12-02T15:00:00+00:00"
+          },
+          {
+            "title": "ECB publishes new digital euro progress report",
+            "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+            "published_utc": "2026-12-02T09:00:00+00:00"
+          },
+          {
+            "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+            "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+            "published_utc": "2026-12-02T08:40:00+00:00"
+          }
+        ],
+        "latest_publication_utc": "2026-12-14T16:40:00+00:00",
+        "rejected_items": 0,
+        "note": "Publication date, not event date; open source article to verify relevance."
+      }
+    }
+  },
+  "limitations": [
+    "Context only, never a buy/sell signal. No account access or orders.",
+    "DefiLlama USD TVL can change with prices; it is not net inflow. USD-pegged stablecoin market cap changes are not exchange deposits.",
+    "Hyperliquid funding and open interest represent one derivatives venue; no market-wide liquidation data. Derivatives are observation only.",
+    "Hyperliquid asset context lacks a server observation timestamp; retrieval time is not exchange time.",
+    "CoinPaprika free plan may omit circulating supply; null is unknown, not zero. Total or maximum supply cannot establish vesting dates.",
+    "RSS headlines are notices, not a forward economic calendar or complete crypto news coverage. Project event leads are unverified aggregator records. Verify primary articles and official calendars.",
+    "No automatic unlock calendar, exchange netflows, wallet concentration, liquidation totals or independently confirmed project event feed. Check separately before an entry.",
+    "No historical point-in-time validation of these features. Do not change the frozen V3 paper strategy or treat missing data as favorable."
+  ],
+  "manual_verification": {
+    "unlock_calendar": "Check official project vesting documentation and dated announcements; unknown is not no unlock.",
+    "macro_calendar": [
+      "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "https://www.bls.gov/schedule/news_release/"
+    ]
+  }
+}
