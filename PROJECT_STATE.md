@@ -10,3 +10,5 @@ Fecha de documentación: 2026-12-16.
 - Estado de cartera, operaciones, saldos y límites exactos: mantener en contexto/registro privado autorizado. No consta aquí el estado de posiciones; no inferirlo.
 - Las instrucciones permanentes del proyecto ChatGPT son necesarias para iniciar la lectura; un archivo del repositorio por sí solo no garantiza que un asistente lo consulte.
 - No se ha modificado el colector, la frecuencia de recopilación ni el código de ejecución con esta actualización documental.
+
+- Requisito nuevo: cotizaciones de Bitvavo obtenidas durante cada solicitud; snapshot horario solo para contexto. Estado de acceso bajo demanda: no verificado; la consulta REST desde la herramienta web no devolvió datos y el conector GitHub disponible no expone lanzamiento de workflows. No declarar resuelto el acceso en directo hasta probarlo. Ver OPERATING_PROTOCOL.md v1.1.
