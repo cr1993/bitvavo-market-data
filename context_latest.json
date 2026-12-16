@@ -1,48 +1,48 @@
 {
   "schema_version": 1,
   "status": "partial",
-  "started_utc": "2026-12-16T11:57:05.728629+00:00",
-  "finished_utc": "2026-12-16T11:57:09.461791+00:00",
+  "started_utc": "2026-12-16T21:26:08.758185+00:00",
+  "finished_utc": "2026-12-16T21:26:11.938736+00:00",
   "groups": {
     "defi_global": {
       "status": "ok",
-      "retrieved_utc": "2026-12-16T11:57:05.907165+00:00",
+      "retrieved_utc": "2026-12-16T21:26:08.851571+00:00",
       "data": {
         "source": "https://api.llama.fi/v2/historicalChainTvl",
         "global_tvl": {
           "date_utc": "2026-12-15T00:00:00+00:00",
-          "value_usd": 57471682862.0,
+          "value_usd": 57471713814.0,
           "change_pct": {
-            "1": -2.89950028368402,
-            "7": -2.3230830823712245,
-            "30": -17.62371065267979
+            "1": -2.899447989153603,
+            "7": -2.3230304774050636,
+            "30": -17.62366628921378
           }
         }
       }
     },
     "defi_chains": {
       "status": "ok",
-      "retrieved_utc": "2026-12-16T11:57:08.634047+00:00",
+      "retrieved_utc": "2026-12-16T21:26:09.501894+00:00",
       "data": {
         "chains": {
           "Ethereum": {
             "source": "https://api.llama.fi/v2/historicalChainTvl/Ethereum",
             "date_utc": "2026-12-15T00:00:00+00:00",
-            "value_usd": 30839412040.0,
+            "value_usd": 30839420270.0,
             "change_pct": {
-              "1": -4.040619187960736,
-              "7": -4.459859142104472,
-              "30": -16.17844974029512
+              "1": -4.040593582621021,
+              "7": -4.459833645659916,
+              "30": -16.178427371147563
             }
           },
           "Solana": {
             "source": "https://api.llama.fi/v2/historicalChainTvl/Solana",
             "date_utc": "2026-12-15T00:00:00+00:00",
-            "value_usd": 3899434042.0,
+            "value_usd": 3899434043.0,
             "change_pct": {
-              "1": -2.67983847140566,
-              "7": -5.098373757111063,
-              "30": -16.54557679820835
+              "1": -2.6798384464481573,
+              "7": -5.098373732773787,
+              "30": -16.54557677680668
             }
           },
           "Hyperliquid L1": {
@@ -91,7 +91,7 @@
     },
     "stablecoins": {
       "status": "ok",
-      "retrieved_utc": "2026-12-16T11:57:05.949118+00:00",
+      "retrieved_utc": "2026-12-16T21:26:08.946133+00:00",
       "data": {
         "source": "https://stablecoins.llama.fi/stablecoincharts/all",
         "usd_pegged_stablecoin_cap": {
@@ -107,99 +107,99 @@
     },
     "derivatives": {
       "status": "partial",
-      "retrieved_utc": "2026-12-16T11:57:05.992664+00:00",
+      "retrieved_utc": "2026-12-16T21:26:09.146810+00:00",
       "data": {
         "source": "https://api.hyperliquid.xyz/info",
         "venue": "Hyperliquid default perpetual market",
         "exchange_timestamp_utc": null,
         "assets": {
           "BTC": {
-            "funding_rate_pct_per_hour": -0.00050711,
-            "open_interest_base_units": 45580.45134,
-            "mark_price_usd": 44007.3,
-            "approx_open_interest_usd": 2005872596.2547822,
-            "day_notional_volume_usd": 3545740433.40651,
-            "premium_pct": -0.04678607
+            "funding_rate_pct_per_hour": 0.00125,
+            "open_interest_base_units": 50021.27724,
+            "mark_price_usd": 43910.0,
+            "approx_open_interest_usd": 2196434283.6084003,
+            "day_notional_volume_usd": 4146131548.6893606,
+            "premium_pct": -0.01593553
           },
           "ETH": {
-            "funding_rate_pct_per_hour": 0.00125,
-            "open_interest_base_units": 778547.7259999999,
-            "mark_price_usd": 1376.5,
-            "approx_open_interest_usd": 1071670944.8389999,
-            "day_notional_volume_usd": 733580673.0282203,
-            "premium_pct": -0.028322649999999998
+            "funding_rate_pct_per_hour": 0.00120752,
+            "open_interest_base_units": 810504.2026,
+            "mark_price_usd": 1350.6,
+            "approx_open_interest_usd": 1094666976.03156,
+            "day_notional_volume_usd": 787378385.1282605,
+            "premium_pct": -0.02664239
           },
           "SOL": {
-            "funding_rate_pct_per_hour": 0.00042581,
-            "open_interest_base_units": 4555181.540000001,
-            "mark_price_usd": 55.39,
-            "approx_open_interest_usd": 252311505.50060007,
-            "day_notional_volume_usd": 136034406.20518014,
-            "premium_pct": -0.034289839999999995
+            "funding_rate_pct_per_hour": 0.00081824,
+            "open_interest_base_units": 4783988.779999999,
+            "mark_price_usd": 53.9967,
+            "approx_open_interest_usd": 258319606.95702595,
+            "day_notional_volume_usd": 160013041.71966994,
+            "premium_pct": -0.046274869999999996
           },
           "LTC": {
             "funding_rate_pct_per_hour": 0.00125,
-            "open_interest_base_units": 322436.9,
-            "mark_price_usd": 41.0874,
-            "approx_open_interest_usd": 13248093.885060001,
-            "day_notional_volume_usd": 10549110.16306,
-            "premium_pct": 0.0
+            "open_interest_base_units": 334428.92,
+            "mark_price_usd": 40.409,
+            "approx_open_interest_usd": 13513938.228279999,
+            "day_notional_volume_usd": 13991165.264080005,
+            "premium_pct": -0.01014098
           },
           "LINK": {
-            "funding_rate_pct_per_hour": 0.00125,
-            "open_interest_base_units": 2833433.0,
-            "mark_price_usd": 6.953,
-            "approx_open_interest_usd": 19700859.649,
-            "day_notional_volume_usd": 4186093.797679997,
-            "premium_pct": -0.028749260000000002
+            "funding_rate_pct_per_hour": 0.0012089000000000002,
+            "open_interest_base_units": 3022660.0,
+            "mark_price_usd": 6.8656,
+            "approx_open_interest_usd": 20752374.496,
+            "day_notional_volume_usd": 4234734.451160001,
+            "premium_pct": -0.013391750000000001
           },
           "XRP": {
-            "funding_rate_pct_per_hour": 0.00016697,
-            "open_interest_base_units": 86747508.0,
-            "mark_price_usd": 0.73655,
-            "approx_open_interest_usd": 63893877.017400004,
-            "day_notional_volume_usd": 55203808.262220025,
-            "premium_pct": -0.03717623
+            "funding_rate_pct_per_hour": -0.00060391,
+            "open_interest_base_units": 84209808.0,
+            "mark_price_usd": 0.72706,
+            "approx_open_interest_usd": 61225583.004480004,
+            "day_notional_volume_usd": 48786663.7956,
+            "premium_pct": -0.05992765
           },
           "DOT": {
-            "funding_rate_pct_per_hour": -0.0023841599999999998,
-            "open_interest_base_units": 7334059.0,
-            "mark_price_usd": 0.53938,
-            "approx_open_interest_usd": 3955844.7434199997,
-            "day_notional_volume_usd": 1276675.953484,
-            "premium_pct": -0.07408093
+            "funding_rate_pct_per_hour": -0.00253477,
+            "open_interest_base_units": 7420038.8,
+            "mark_price_usd": 0.52765,
+            "approx_open_interest_usd": 3915183.4728199993,
+            "day_notional_volume_usd": 1635728.4291469997,
+            "premium_pct": -0.07572171999999999
           },
           "STRK": {
-            "funding_rate_pct_per_hour": -0.015288469999999998,
-            "open_interest_base_units": 310344220.0,
-            "mark_price_usd": 0.04168,
-            "approx_open_interest_usd": 12935147.0896,
-            "day_notional_volume_usd": 19724342.982338995,
-            "premium_pct": -0.31130268
+            "funding_rate_pct_per_hour": -0.01220211,
+            "open_interest_base_units": 289959294.79999995,
+            "mark_price_usd": 0.0383,
+            "approx_open_interest_usd": 11105440.99084,
+            "day_notional_volume_usd": 9651447.796724001,
+            "premium_pct": -0.13034411
           },
           "ENA": {
-            "funding_rate_pct_per_hour": 0.00125,
-            "open_interest_base_units": 314562412.0,
-            "mark_price_usd": 0.098809,
-            "approx_open_interest_usd": 31081597.367308,
-            "day_notional_volume_usd": 17544874.081249006,
-            "premium_pct": -0.01011664
+            "funding_rate_pct_per_hour": 0.00045723000000000004,
+            "open_interest_base_units": 307336052.0,
+            "mark_price_usd": 0.10056,
+            "approx_open_interest_usd": 30905713.389119998,
+            "day_notional_volume_usd": 15613682.401089998,
+            "premium_pct": -0.00198772
           },
           "ALGO": {
-            "funding_rate_pct_per_hour": 0.00125,
-            "open_interest_base_units": 46776524.0,
-            "mark_price_usd": 0.093885,
-            "approx_open_interest_usd": 4391613.95574,
-            "day_notional_volume_usd": 4339293.478958998,
-            "premium_pct": 0.0
+            "funding_rate_pct_per_hour": -1.454e-05,
+            "open_interest_base_units": 45761348.0,
+            "mark_price_usd": 0.096355,
+            "approx_open_interest_usd": 4409334.68654,
+            "day_notional_volume_usd": 2159662.5957589983,
+            "premium_pct": -0.07769122
           },
           "HYPE": {
-            "funding_rate_pct_per_hour": 0.00074297,
-            "open_interest_base_units": 18517996.599999994,
-            "mark_price_usd": 63.9447,
-            "approx_open_interest_usd": 1184127737.1880195,
-            "day_notional_volume_usd": 397323988.9164705,
-            "premium_pct": -0.08409666
+            "funding_rate_pct_per_hour": 0.0011478999999999999,
+            "open_interest_base_units": 18451586.09999999,
+            "mark_price_usd": 62.61,
+            "approx_open_interest_usd": 1155253805.7209995,
+            "day_notional_volume_usd": 324038845.8034299,
+            "premium_pct": 0.0
           }
         },
         "missing_assets": [
@@ -210,14 +210,14 @@
     },
     "tokenomics": {
       "status": "ok",
-      "retrieved_utc": "2026-12-16T11:57:08.891287+00:00",
+      "retrieved_utc": "2026-12-16T21:26:10.675308+00:00",
       "data": {
         "assets": {
           "BTC": {
             "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin?quotes=USD",
             "id": "btc-bitcoin",
-            "observed_utc": "2026-12-16T11:56:05+00:00",
-            "market_cap_usd": 884615230024.0,
+            "observed_utc": "2026-12-16T21:22:05+00:00",
+            "market_cap_usd": 880560131422.0,
             "circulating_supply": null,
             "total_supply": 20124391.0,
             "max_supply": 21000000.0,
@@ -227,8 +227,8 @@
           "ETH": {
             "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum?quotes=USD",
             "id": "eth-ethereum",
-            "observed_utc": "2026-12-16T11:56:05+00:00",
-            "market_cap_usd": 168098779623.0,
+            "observed_utc": "2026-12-16T21:22:05+00:00",
+            "market_cap_usd": 164772697939.0,
             "circulating_supply": null,
             "total_supply": 122308451.0,
             "max_supply": null,
@@ -238,10 +238,10 @@
           "SOL": {
             "source": "https://api.coinpaprika.com/v1/tickers/sol-solana?quotes=USD",
             "id": "sol-solana",
-            "observed_utc": "2026-12-16T11:56:05+00:00",
-            "market_cap_usd": 32926201600.0,
+            "observed_utc": "2026-12-16T21:22:05+00:00",
+            "market_cap_usd": 32053799959.0,
             "circulating_supply": null,
-            "total_supply": 639375250.0,
+            "total_supply": 639375071.0,
             "max_supply": null,
             "circulating_fraction_of_total": null,
             "unlock_calendar_status": "not_available"
@@ -249,8 +249,8 @@
           "XRP": {
             "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp?quotes=USD",
             "id": "xrp-xrp",
-            "observed_utc": "2026-12-16T11:53:06+00:00",
-            "market_cap_usd": 46978840811.0,
+            "observed_utc": "2026-12-16T21:22:05+00:00",
+            "market_cap_usd": 46240191745.0,
             "circulating_supply": null,
             "total_supply": 99985531706.0,
             "max_supply": 100000000000.0,
@@ -260,8 +260,8 @@
           "LINK": {
             "source": "https://api.coinpaprika.com/v1/tickers/link-chainlink?quotes=USD",
             "id": "link-chainlink",
-            "observed_utc": "2026-12-16T11:56:05+00:00",
-            "market_cap_usd": 5322562301.0,
+            "observed_utc": "2026-12-16T21:22:05+00:00",
+            "market_cap_usd": 5247907943.0,
             "circulating_supply": null,
             "total_supply": 1000000000.0,
             "max_supply": 1000000000.0,
@@ -271,8 +271,8 @@
           "HYPE": {
             "source": "https://api.coinpaprika.com/v1/tickers/hype-hyperliquid?quotes=USD",
             "id": "hype-hyperliquid",
-            "observed_utc": "2026-12-16T11:56:05+00:00",
-            "market_cap_usd": 15188158004.0,
+            "observed_utc": "2026-12-16T21:25:05+00:00",
+            "market_cap_usd": 14882316924.0,
             "circulating_supply": null,
             "total_supply": 949669272.0,
             "max_supply": 1000000000.0,
@@ -282,10 +282,10 @@
           "LTC": {
             "source": "https://api.coinpaprika.com/v1/tickers/ltc-litecoin?quotes=USD",
             "id": "ltc-litecoin",
-            "observed_utc": "2026-12-16T11:56:05+00:00",
-            "market_cap_usd": 3100382194.0,
+            "observed_utc": "2026-12-16T21:23:05+00:00",
+            "market_cap_usd": 3040338498.0,
             "circulating_supply": null,
-            "total_supply": 77940963.0,
+            "total_supply": 77939644.0,
             "max_supply": 84000000.0,
             "circulating_fraction_of_total": null,
             "unlock_calendar_status": "not_available"
@@ -293,8 +293,8 @@
           "ALGO": {
             "source": "https://api.coinpaprika.com/v1/tickers/algo-algorand?quotes=USD",
             "id": "algo-algorand",
-            "observed_utc": "2026-12-16T11:54:05+00:00",
-            "market_cap_usd": 853668562.0,
+            "observed_utc": "2026-12-16T21:25:05+00:00",
+            "market_cap_usd": 876146360.0,
             "circulating_supply": null,
             "total_supply": 10000000000.0,
             "max_supply": 10000000000.0,
@@ -304,8 +304,8 @@
           "ENA": {
             "source": "https://api.coinpaprika.com/v1/tickers/ena-ethena?quotes=USD",
             "id": "ena-ethena",
-            "observed_utc": "2026-12-16T11:51:05+00:00",
-            "market_cap_usd": 1337301662.0,
+            "observed_utc": "2026-12-16T21:24:05+00:00",
+            "market_cap_usd": 1367437001.0,
             "circulating_supply": null,
             "total_supply": 15000000000.0,
             "max_supply": null,
@@ -315,10 +315,10 @@
           "KAIA": {
             "source": "https://api.coinpaprika.com/v1/tickers/kaia-kaia?quotes=USD",
             "id": "kaia-kaia",
-            "observed_utc": "2026-12-16T11:56:05+00:00",
-            "market_cap_usd": 186429592.0,
+            "observed_utc": "2026-12-16T21:25:05+00:00",
+            "market_cap_usd": 182441526.0,
             "circulating_supply": null,
-            "total_supply": 6491201713.0,
+            "total_supply": 6491507322.0,
             "max_supply": null,
             "circulating_fraction_of_total": null,
             "unlock_calendar_status": "not_available"
@@ -326,10 +326,10 @@
           "DOT": {
             "source": "https://api.coinpaprika.com/v1/tickers/dot-polkadot?quotes=USD",
             "id": "dot-polkadot",
-            "observed_utc": "2026-12-16T11:54:05+00:00",
-            "market_cap_usd": 926967594.0,
+            "observed_utc": "2026-12-16T21:24:05+00:00",
+            "market_cap_usd": 906662325.0,
             "circulating_supply": null,
-            "total_supply": 1716963240.0,
+            "total_supply": 1717022707.0,
             "max_supply": null,
             "circulating_fraction_of_total": null,
             "unlock_calendar_status": "not_available"
@@ -337,8 +337,8 @@
           "STRK": {
             "source": "https://api.coinpaprika.com/v1/tickers/strk-starknet?quotes=USD",
             "id": "strk-starknet",
-            "observed_utc": "2026-12-16T11:52:05+00:00",
-            "market_cap_usd": 334916940.0,
+            "observed_utc": "2026-12-16T21:25:05+00:00",
+            "market_cap_usd": 310406712.0,
             "circulating_supply": null,
             "total_supply": 10000000000.0,
             "max_supply": 10000000000.0,
@@ -348,8 +348,8 @@
           "ICNT": {
             "source": "https://api.coinpaprika.com/v1/tickers/icnt-impossible-cloud-network?quotes=USD",
             "id": "icnt-impossible-cloud-network",
-            "observed_utc": "2026-12-16T11:56:05+00:00",
-            "market_cap_usd": 71448336.0,
+            "observed_utc": "2026-12-16T21:25:05+00:00",
+            "market_cap_usd": 73054655.0,
             "circulating_supply": null,
             "total_supply": 700000000.0,
             "max_supply": 700000000.0,
@@ -363,7 +363,7 @@
     },
     "project_event_leads": {
       "status": "ok",
-      "retrieved_utc": "2026-12-16T11:57:09.461259+00:00",
+      "retrieved_utc": "2026-12-16T21:26:11.938245+00:00",
       "data": {
         "assets": {
           "BTC": {
@@ -464,7 +464,7 @@
     },
     "fed_monetary": {
       "status": "ok",
-      "retrieved_utc": "2026-12-16T11:57:05.993657+00:00",
+      "retrieved_utc": "2026-12-16T21:26:09.011399+00:00",
       "data": {
         "source": "https://www.federalreserve.gov/feeds/press_monetary.xml",
         "items": [
@@ -536,7 +536,7 @@
     },
     "ecb_press": {
       "status": "ok",
-      "retrieved_utc": "2026-12-16T11:57:06.458508+00:00",
+      "retrieved_utc": "2026-12-16T21:26:09.431126+00:00",
       "data": {
         "source": "https://www.ecb.europa.eu/rss/press.html",
         "items": [
