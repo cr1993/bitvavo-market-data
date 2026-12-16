@@ -1,9 +1,9 @@
 # Protocolo operativo de continuidad
-Versión 1.0 — 2026-12-16. Fuente: acuerdos del proyecto. No sustituye sus instrucciones privadas.
+Versión 1.1 — 2026-12-16. Fuente: acuerdos del proyecto. No sustituye sus instrucciones privadas.
 
 ## Lectura obligatoria antes de cada análisis (incluidas conversaciones nuevas y tareas programadas)
 1. Leer README.md, PROJECT_STATE.md, este protocolo y TRADING_STRATEGY.md desde la rama principal. Consultar CHANGELOG.md cuando haya cambios.
-2. Recuperar latest.json o latest.md mediante el conector de GitHub. No buscar primero cotizaciones genéricas ni pedir capturas.
+2. Recuperar latest.json o latest.md mediante el conector de GitHub para contexto técnico y obtener cotizaciones nuevas de Bitvavo durante la solicitud, conforme al requisito de actualidad de este documento. No buscar primero cotizaciones genéricas ni pedir capturas.
 3. Verificar fecha UTC de generación, antigüedad respecto a la consulta, estado completo/parcial, cobertura, incidencias, datos por activo y cierre de velas. Mostrar fuente, hora Europe/Berlin y antigüedad. Las consultas son secuenciales: la marca global no garantiza que todos los datos sean simultáneos. Distinguir última transacción, bid/ask y precio de ejecución.
 4. Si hay datos faltantes, descartar únicamente los pares afectados cuando sea posible. Si el conjunto es antiguo, incompleto para el análisis o incoherente, informar y no emitir una entrada operativa. Una recopilación periódica no es tiempo real. Como control de infraestructura, más de 90 minutos de antigüedad con frecuencia horaria esperada constituye una alerta de retraso, no un permiso para ejecutar dentro de ese intervalo.
 5. Contrastar mercado, tendencia, liquidez, spread, costes y riesgo. Usar fuentes externas verificables para macroeconomía cuando proceda; no sustituir silenciosamente el precio de Bitvavo por agregadores.
@@ -14,3 +14,6 @@ Versión 1.0 — 2026-12-16. Fuente: acuerdos del proyecto. No sustituye sus ins
 
 ## Fallo de continuidad
 Si GitHub no está disponible, identificar el fallo, no simular una consulta y no presentar datos históricos como actuales. Si falta documentación privada, mantener los límites conocidos y abstenerse de una decisión operativa que requiera información ausente.
+
+## Requisito obligatorio de actualidad (2026-12-16)
+Ante «verifica/revisa/actualiza el mercado», recuperar cotizaciones EUR de Bitvavo durante esa misma solicitud mediante una consulta nueva a su API pública o un servicio de lectura conectado a su WebSocket. La recopilación horaria de GitHub se usa para contexto técnico e histórico; no satisface este requisito por sí sola. Mostrar hora de captura por activo o lote, hora de consulta y retraso verificable, diferenciando última operación y bid/ask. Como criterio técnico provisional de aceptación, exigir cotizaciones capturadas durante la solicitud y con antigüedad no superior a 60 segundos al validarlas; si el análisis demora, refrescar antes de emitir niveles ejecutables. Las velas cerradas tienen su propia temporalidad: exigir la última vela cerrada disponible y comprobar continuidad. Si no es posible verificar frescura, indicar «datos actuales no verificables», no sustituirlos por datos antiguos ni por otro exchange, y no recomendar una entrada ejecutable. No solicitar capturas como rutina. Una consulta reciente no garantiza el precio futuro de ejecución. El umbral es un control de calidad de datos, no un cambio de estrategia ni de límites de riesgo.
