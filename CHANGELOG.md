@@ -17,3 +17,9 @@
 - Se añade live_quotes.py, live_request.json y workflow independiente para una consulta pública getTicker24h con bid/ask, timestamps y validación; no modifica el colector histórico.
 - Prueba real: 417 pares válidos, dos inválidos, lista completa; captura 02:10:14.435 UTC. El resultado corresponde al primer commit de prueba. Latencia y repetibilidad sujetas a GitHub Actions; verificar cada solicitud y no usar datos caducados.
 - Se documenta el control por request_id/trigger_sha y el límite de 60 segundos al consumir. Sin cambios en estrategia ni riesgos.
+
+## 2026-12-16 — Sincronización de tareas programadas
+- Se actualizaron y verificaron las instrucciones de las dos automatizaciones de revisión: vigilancia condicional cada 4 horas e informe diario a las 08:00 Europe/Berlin. Sin cambios de frecuencia ni límites de riesgo.
+- Se autoriza en ambas exclusivamente la modificación de los archivos activadores live_request.json y, si corresponde, market_request.json. Verificar identidad y cotizaciones nuevas con antigüedad <=60 s al validar; no sustituir por snapshots históricos.
+- Se refuerza el control de libro reciente (<=60 s para entradas) y la notificación de incidencias técnicas relevantes, sin alertas rutinarias de ausencia de oportunidad en vigilancia condicional.
+- Tras actualizar, las dos tareas constaban activas y con próxima revisión prevista a las 08:00; la revisión previa de las 04:00 no tenía registro visible. La configuración guardada no demuestra ejecución ni entrega futura. Pendiente comprobar un resultado programado válido.
