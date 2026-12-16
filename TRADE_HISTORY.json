@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "visibility": "public_template_only",
+  "status": "not_available_in_public_repository",
+  "positions_status": "unknown",
+  "note": "Este archivo no contiene operaciones ni saldos. No implica ausencia de posiciones, operaciones o pérdidas. Consultar el registro privado autorizado. No publicar datos personales, claves ni órdenes.",
+  "record_schema": {
+    "trade_id": "string",
+    "market": "string",
+    "side": "buy/sell",
+    "execution_time_utc": "ISO-8601",
+    "quantity": "decimal",
+    "execution_price_eur": "decimal",
+    "fee_eur": "decimal",
+    "status": "confirmed/pending/closed",
+    "source": "private verified record",
+    "realized_pnl_eur": "decimal or null"
+  }
+}
