@@ -4,12 +4,19 @@
   "started_utc": "2026-12-15T22:45:01.031000+00:00",
   "fingerprint": "f50cbd6597ce94a8ab1da2347982d8781d71d1b9d7c0be397b4e1f3d24b12158",
   "last_check": {
-    "checked_utc": "2026-12-15T22:45:01.031000+00:00",
+    "checked_utc": "2026-12-16T10:11:41.099000+00:00",
     "rule": "momentum_hourly",
-    "action": "no_new_fresh_signal",
-    "errors": {},
+    "action": "cash",
+    "errors": {
+      "LTC-EUR": "missing current signal or daily warmup",
+      "ALGO-EUR": "missing current signal or daily warmup",
+      "KAIA-EUR": "missing current signal or daily warmup",
+      "DOT-EUR": "missing current signal or daily warmup",
+      "STRK-EUR": "missing current signal or daily warmup"
+    },
     "candidate_count": 0,
-    "gap_hours": null
+    "gap_hours": 11.444,
+    "markets_ready": 8
   },
   "metrics_realized": {
     "net_eur": 0,
@@ -22,7 +29,7 @@
     "invalid": false
   },
   "position": null,
-  "monitoring_gaps": 0,
+  "monitoring_gaps": 1,
   "limitations": [
     "Virtual money only. Hourly sampled quotes, not continuous stops; missed checks can exceed 1 EUR risk. No retroactive fills. Observed book is not guaranteed executable; additional 0.3% friction each side plus 0.25% fee. No taxes. No empirical edge established."
   ]
