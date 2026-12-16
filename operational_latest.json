@@ -1,17 +1,17 @@
 {
-  "run_id": "49691365857",
-  "trigger_sha": "b7bee73be10d4190694a805f35a5eb8911cf595d",
+  "run_id": "49708028179",
+  "trigger_sha": "12957c440ed67481baa78547804e2b06dde7e839",
   "event": "push",
-  "started_utc": "2026-12-16T01:17:40.114000+00:00",
-  "finished_utc": "2026-12-16T01:19:21.318000+00:00",
+  "started_utc": "2026-12-16T03:12:42.885000+00:00",
+  "finished_utc": "2026-12-16T03:14:18.299000+00:00",
   "status": "partial",
   "breadth": {
-    "up": 175,
-    "down": 240,
-    "flat": 2
+    "up": 256,
+    "down": 158,
+    "flat": 3
   },
-  "complete_technical_count": 25,
-  "selected_count": 32,
+  "complete_technical_count": 24,
+  "selected_count": 31,
   "errors": [
     {
       "market": "ACE-EUR",
@@ -34,22 +34,27 @@
       "error": "Menos de 100 velas cerradas consecutivas; no se imputan huecos"
     },
     {
-      "market": "LUMIA-EUR",
+      "market": "GEN-EUR",
       "stage": "1h",
       "error": "Menos de 100 velas cerradas consecutivas; no se imputan huecos"
     },
     {
-      "market": "LUMIA-EUR",
+      "market": "GEN-EUR",
       "stage": "4h",
       "error": "Menos de 100 velas cerradas consecutivas; no se imputan huecos"
     },
     {
-      "market": "ARK-EUR",
+      "market": "GEN-EUR",
+      "stage": "1d",
+      "error": "Menos de 100 velas cerradas consecutivas; no se imputan huecos"
+    },
+    {
+      "market": "LUMIA-EUR",
       "stage": "1h",
       "error": "Menos de 100 velas cerradas consecutivas; no se imputan huecos"
     },
     {
-      "market": "ARK-EUR",
+      "market": "LUMIA-EUR",
       "stage": "4h",
       "error": "Menos de 100 velas cerradas consecutivas; no se imputan huecos"
     },
@@ -59,18 +64,18 @@
       "error": "Menos de 100 velas cerradas consecutivas; no se imputan huecos"
     },
     {
-      "market": "MEME-EUR",
+      "market": "ARK-EUR",
       "stage": "1h",
       "error": "Menos de 100 velas cerradas consecutivas; no se imputan huecos"
     },
     {
-      "market": "DRV-EUR",
-      "stage": "1h",
+      "market": "ARK-EUR",
+      "stage": "4h",
       "error": "Menos de 100 velas cerradas consecutivas; no se imputan huecos"
     },
     {
-      "market": "DRV-EUR",
-      "stage": "1d",
+      "market": "FARTCOIN-EUR",
+      "stage": "1h",
       "error": "Menos de 100 velas cerradas consecutivas; no se imputan huecos"
     },
     {
@@ -82,13 +87,12 @@
   "rows": [
     {
       "market": "BTC-EUR",
-      "last": 41320.0,
-      "ticker_utc": "2026-12-16T01:17:38.480000+00:00",
-      "change_24h_pct": -2.648195269060405,
-      "volume_24h_eur": 95384744.67378433,
+      "last": 41709.0,
+      "ticker_utc": "2026-12-16T03:12:38.460000+00:00",
+      "change_24h_pct": -1.355186604228753,
+      "volume_24h_eur": 95890899.78304078,
       "flags": [
-        "trend_not_aligned",
-        "stop_distance_below_one_4h_ATR"
+        "trend_not_aligned"
       ],
       "atr_4h_pct": 2.412757424481687,
       "rsi_4h": 34.419753970408934,
@@ -96,30 +100,28 @@
       "trend_4h": false,
       "volume_ratio_4h": 1.0872983239047511,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 41310.0,
-        "bid_vwap": 41309.0,
+        "ask_vwap": 41702.0,
+        "bid_vwap": 41701.0,
         "capital_eur": 20.0,
         "stop_reference": 40682.0,
         "target_reference": 45200.0,
-        "estimated_loss_eur": 0.5196331944797308,
-        "estimated_gain_eur": 1.6437879064332108,
-        "reward_risk": 3.163362009771163,
-        "flags": [
-          "stop_distance_below_one_4h_ATR"
-        ]
+        "estimated_loss_eur": 0.7027492030108355,
+        "estimated_gain_eur": 1.4403356772997924,
+        "reward_risk": 2.0495728364100105,
+        "flags": []
       }
     },
     {
       "market": "ETH-EUR",
-      "last": 1288.97,
-      "ticker_utc": "2026-12-16T01:17:36.177000+00:00",
-      "change_24h_pct": -0.4371905486509675,
-      "volume_24h_eur": 23044961.895691313,
+      "last": 1303.51,
+      "ticker_utc": "2026-12-16T03:12:41.164000+00:00",
+      "change_24h_pct": 1.0566874437932139,
+      "volume_24h_eur": 23285431.02397746,
       "flags": [
         "trend_not_aligned",
         "reward_risk_below_2"
@@ -130,19 +132,19 @@
       "trend_4h": false,
       "volume_ratio_4h": 0.950807275035241,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 1289.14,
-        "bid_vwap": 1289.13,
+        "ask_vwap": 1303.01,
+        "bid_vwap": 1303.0,
         "capital_eur": 20.0,
         "stop_reference": 1257.38,
         "target_reference": 1388.68,
-        "estimated_loss_eur": 0.7062568016953037,
-        "estimated_gain_eur": 1.3084630776867527,
-        "reward_risk": 1.8526732408748616,
+        "estimated_loss_eur": 0.9116306807603003,
+        "estimated_gain_eur": 1.0816433426981398,
+        "reward_risk": 1.1864929137707925,
         "flags": [
           "reward_risk_below_2"
         ]
@@ -150,13 +152,14 @@
     },
     {
       "market": "SOL-EUR",
-      "last": 51.149,
-      "ticker_utc": "2026-12-16T01:17:40.552000+00:00",
-      "change_24h_pct": -1.283436908943525,
-      "volume_24h_eur": 20123621.489650197,
+      "last": 51.797,
+      "ticker_utc": "2026-12-16T03:12:40.580000+00:00",
+      "change_24h_pct": 0.2807248509254068,
+      "volume_24h_eur": 20120471.452157777,
       "flags": [
         "trend_not_aligned",
-        "stop_distance_below_one_4h_ATR"
+        "stop_distance_below_one_4h_ATR",
+        "reward_risk_below_2"
       ],
       "atr_4h_pct": 2.2643367630283904,
       "rsi_4h": 36.228743934522406,
@@ -164,64 +167,31 @@
       "trend_4h": false,
       "volume_ratio_4h": 1.452461200623046,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 51.121,
-        "bid_vwap": 51.12,
+        "ask_vwap": 51.834,
+        "bid_vwap": 51.829,
         "capital_eur": 20.0,
         "stop_reference": 50.833,
         "target_reference": 54.479,
-        "estimated_loss_eur": 0.3303591511682882,
-        "estimated_gain_eur": 1.0804470285740138,
-        "reward_risk": 3.2705224745647308,
+        "estimated_loss_eur": 0.6009239141658753,
+        "estimated_gain_eur": 0.7904759915833672,
+        "reward_risk": 1.3154344051702511,
         "flags": [
-          "stop_distance_below_one_4h_ATR"
-        ]
-      }
-    },
-    {
-      "market": "XRP-EUR",
-      "last": 0.68666,
-      "ticker_utc": "2026-12-16T01:17:40.519000+00:00",
-      "change_24h_pct": -1.3787952776261658,
-      "volume_24h_eur": 19493924.72198994,
-      "flags": [
-        "trend_not_aligned",
-        "stop_distance_below_one_4h_ATR"
-      ],
-      "atr_4h_pct": 1.966539664808659,
-      "rsi_4h": 35.71951722971892,
-      "trend_daily": false,
-      "trend_4h": false,
-      "volume_ratio_4h": 1.2006481107407174,
-      "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
-        "4h": "2026-12-16T00:00:00+00:00",
-        "1d": "2026-12-16T00:00:00+00:00"
-      },
-      "range_scenario": {
-        "ask_vwap": 0.68635,
-        "bid_vwap": 0.6863400000000001,
-        "capital_eur": 20.0,
-        "stop_reference": 0.68125,
-        "target_reference": 0.7373,
-        "estimated_loss_eur": 0.365904144082279,
-        "estimated_gain_eur": 1.2494955956963452,
-        "reward_risk": 3.4148167379470222,
-        "flags": [
-          "stop_distance_below_one_4h_ATR"
+          "stop_distance_below_one_4h_ATR",
+          "reward_risk_below_2"
         ]
       }
     },
     {
       "market": "HYPE-EUR",
-      "last": 57.175,
-      "ticker_utc": "2026-12-16T01:17:40.616000+00:00",
-      "change_24h_pct": 2.023518495387311,
-      "volume_24h_eur": 19214328.904575765,
+      "last": 58.429,
+      "ticker_utc": "2026-12-16T03:12:40.674000+00:00",
+      "change_24h_pct": 3.2259774216914394,
+      "volume_24h_eur": 19093271.62714209,
       "flags": [
         "trend_not_aligned",
         "loss_limit",
@@ -233,19 +203,19 @@
       "trend_4h": true,
       "volume_ratio_4h": 1.61159228497303,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 57.132,
-        "bid_vwap": 57.11999999999999,
+        "ask_vwap": 58.43900000000001,
+        "bid_vwap": 58.42930019720559,
         "capital_eur": 20.0,
         "stop_reference": 54.793,
         "target_reference": 60.581,
-        "estimated_loss_eur": 1.0287616029314357,
-        "estimated_gain_eur": 0.9752448913695311,
-        "reward_risk": 0.9479794819233048,
+        "estimated_loss_eur": 1.4530571689912328,
+        "estimated_gain_eur": 0.506129316616029,
+        "reward_risk": 0.3483203052274971,
         "flags": [
           "loss_limit",
           "reward_risk_below_2"
@@ -253,13 +223,50 @@
       }
     },
     {
-      "market": "ADA-EUR",
-      "last": 0.11164,
-      "ticker_utc": "2026-12-16T01:17:38.837000+00:00",
-      "change_24h_pct": 1.8148654810761666,
-      "volume_24h_eur": 8157443.661196825,
+      "market": "XRP-EUR",
+      "last": 0.69453,
+      "ticker_utc": "2026-12-16T03:12:40.550000+00:00",
+      "change_24h_pct": -0.2355746441242812,
+      "volume_24h_eur": 18023284.828222375,
       "flags": [
         "trend_not_aligned",
+        "stop_distance_below_one_4h_ATR",
+        "reward_risk_below_2"
+      ],
+      "atr_4h_pct": 1.966539664808659,
+      "rsi_4h": 35.71951722971892,
+      "trend_daily": false,
+      "trend_4h": false,
+      "volume_ratio_4h": 1.2006481107407174,
+      "last_closed_utc": {
+        "1h": "2026-12-16T03:00:00+00:00",
+        "4h": "2026-12-16T00:00:00+00:00",
+        "1d": "2026-12-16T00:00:00+00:00"
+      },
+      "range_scenario": {
+        "ask_vwap": 0.69395,
+        "bid_vwap": 0.69394,
+        "capital_eur": 20.0,
+        "stop_reference": 0.68125,
+        "target_reference": 0.7373,
+        "estimated_loss_eur": 0.5809327895250007,
+        "estimated_gain_eur": 1.0167754191313279,
+        "reward_risk": 1.750246220329022,
+        "flags": [
+          "stop_distance_below_one_4h_ATR",
+          "reward_risk_below_2"
+        ]
+      }
+    },
+    {
+      "market": "ADA-EUR",
+      "last": 0.11335,
+      "ticker_utc": "2026-12-16T03:12:38.925000+00:00",
+      "change_24h_pct": 3.0923146884947794,
+      "volume_24h_eur": 8310638.864378096,
+      "flags": [
+        "trend_not_aligned",
+        "loss_limit",
         "reward_risk_below_2"
       ],
       "atr_4h_pct": 2.094709101385625,
@@ -268,70 +275,35 @@
       "trend_4h": false,
       "volume_ratio_4h": 1.239663572887918,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 0.11162,
-        "bid_vwap": 0.1116,
+        "ask_vwap": 0.11341,
+        "bid_vwap": 0.11338,
         "capital_eur": 20.0,
         "stop_reference": 0.10839,
         "target_reference": 0.11733,
-        "estimated_loss_eur": 0.7913329970333542,
-        "estimated_gain_eur": 0.7929965814012085,
-        "reward_risk": 1.0021022557811832,
+        "estimated_loss_eur": 1.0945118519430643,
+        "estimated_gain_eur": 0.4648115546777447,
+        "reward_risk": 0.42467475692709433,
         "flags": [
-          "reward_risk_below_2"
-        ]
-      }
-    },
-    {
-      "market": "EURC-EUR",
-      "last": 0.99996,
-      "ticker_utc": "2026-12-16T01:17:40.321000+00:00",
-      "change_24h_pct": -0.003000030000310794,
-      "volume_24h_eur": 3498519.4901970406,
-      "flags": [
-        "stablecoin",
-        "trend_not_aligned",
-        "stop_distance_below_one_4h_ATR",
-        "reward_risk_below_2"
-      ],
-      "atr_4h_pct": 0.05432000475318736,
-      "rsi_4h": 46.400935971770224,
-      "trend_daily": false,
-      "trend_4h": false,
-      "volume_ratio_4h": 0.39932721620177636,
-      "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
-        "4h": "2026-12-16T00:00:00+00:00",
-        "1d": "2026-12-16T00:00:00+00:00"
-      },
-      "range_scenario": {
-        "ask_vwap": 1.00002,
-        "bid_vwap": 0.99999,
-        "capital_eur": 20.0,
-        "stop_reference": 0.9995,
-        "target_reference": 1.00045,
-        "estimated_loss_eur": 0.22920457574148045,
-        "estimated_gain_eur": -0.21041292426269464,
-        "reward_risk": -0.9180136285761551,
-        "flags": [
-          "stop_distance_below_one_4h_ATR",
+          "loss_limit",
           "reward_risk_below_2"
         ]
       }
     },
     {
       "market": "TAO-EUR",
-      "last": 134.73,
-      "ticker_utc": "2026-12-16T01:17:37.044000+00:00",
-      "change_24h_pct": 1.2094350961538325,
-      "volume_24h_eur": 3463300.485782314,
+      "last": 139.08,
+      "ticker_utc": "2026-12-16T03:12:41.998000+00:00",
+      "change_24h_pct": 4.437936472178428,
+      "volume_24h_eur": 3414882.0038346946,
       "flags": [
         "trend_not_aligned",
-        "stop_distance_below_one_4h_ATR"
+        "loss_limit",
+        "reward_risk_below_2"
       ],
       "atr_4h_pct": 3.0974783426509918,
       "rsi_4h": 44.322947091590834,
@@ -339,30 +311,31 @@
       "trend_4h": false,
       "volume_ratio_4h": 0.5236408883793379,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 134.65,
-        "bid_vwap": 134.56,
+        "ask_vwap": 139.08,
+        "bid_vwap": 139.03,
         "capital_eur": 20.0,
         "stop_reference": 131.58,
         "target_reference": 148.99,
-        "estimated_loss_eur": 0.6699243364781182,
-        "estimated_gain_eur": 1.8877334937537995,
-        "reward_risk": 2.8178308966619525,
+        "estimated_loss_eur": 1.2856292199221926,
+        "estimated_gain_eur": 1.1905616546875812,
+        "reward_risk": 0.9260536679149491,
         "flags": [
-          "stop_distance_below_one_4h_ATR"
+          "loss_limit",
+          "reward_risk_below_2"
         ]
       }
     },
     {
       "market": "NEAR-EUR",
-      "last": 2.1767,
-      "ticker_utc": "2026-12-16T01:17:35.725000+00:00",
-      "change_24h_pct": 3.622774445396537,
-      "volume_24h_eur": 3428672.836268572,
+      "last": 2.193,
+      "ticker_utc": "2026-12-16T03:12:40.713000+00:00",
+      "change_24h_pct": 3.394625176803401,
+      "volume_24h_eur": 3328650.078153376,
       "flags": [
         "trend_not_aligned",
         "loss_limit",
@@ -374,19 +347,19 @@
       "trend_4h": false,
       "volume_ratio_4h": 0.42484732744327286,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 2.1754,
-        "bid_vwap": 2.1744,
+        "ask_vwap": 2.1980001766396735,
+        "bid_vwap": 2.1962,
         "capital_eur": 20.0,
         "stop_reference": 2.0705,
         "target_reference": 2.3777,
-        "estimated_loss_eur": 1.172782477215538,
-        "estimated_gain_eur": 1.6206110137283822,
-        "reward_risk": 1.3818513195866422,
+        "estimated_loss_eur": 1.36636683001527,
+        "estimated_gain_eur": 1.398304558450949,
+        "reward_risk": 1.023374197714769,
         "flags": [
           "loss_limit",
           "reward_risk_below_2"
@@ -394,17 +367,53 @@
       }
     },
     {
+      "market": "EURC-EUR",
+      "last": 1.0002,
+      "ticker_utc": "2026-12-16T03:12:40.349000+00:00",
+      "change_24h_pct": 0.01899981000188511,
+      "volume_24h_eur": 3278317.9675338976,
+      "flags": [
+        "stablecoin",
+        "trend_not_aligned",
+        "reward_risk_below_2"
+      ],
+      "atr_4h_pct": 0.05432000475318736,
+      "rsi_4h": 46.400935971770224,
+      "trend_daily": false,
+      "trend_4h": false,
+      "volume_ratio_4h": 0.39932721620177636,
+      "last_closed_utc": {
+        "1h": "2026-12-16T03:00:00+00:00",
+        "4h": "2026-12-16T00:00:00+00:00",
+        "1d": "2026-12-16T00:00:00+00:00"
+      },
+      "range_scenario": {
+        "ask_vwap": 1.00019,
+        "bid_vwap": 0.99998,
+        "capital_eur": 20.0,
+        "stop_reference": 0.9995,
+        "target_reference": 1.00045,
+        "estimated_loss_eur": 0.23256497248822328,
+        "estimated_gain_eur": -0.21377651498333705,
+        "reward_risk": -0.9192120064175285,
+        "flags": [
+          "reward_risk_below_2"
+        ]
+      }
+    },
+    {
       "market": "EDEN-EUR",
-      "last": 0.051476,
-      "ticker_utc": "2026-12-16T01:17:40.321000+00:00",
-      "change_24h_pct": -62.55637347609764,
-      "volume_24h_eur": 2750995.5608671787,
+      "last": 0.046982,
+      "ticker_utc": "2026-12-16T03:12:40.349000+00:00",
+      "change_24h_pct": -68.2405986574822,
+      "volume_24h_eur": 2721895.1381103215,
       "flags": [
         "trend_not_aligned",
         "atr_above_screen_limit",
         "levels_not_ordered_around_book",
         "stop_distance_below_one_4h_ATR",
-        "spread_too_wide"
+        "loss_limit",
+        "reward_risk_below_2"
       ],
       "atr_4h_pct": 46.53946875648701,
       "rsi_4h": 34.066773896850265,
@@ -412,32 +421,33 @@
       "trend_4h": false,
       "volume_ratio_4h": 1.3138109726264156,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 0.050946,
-        "bid_vwap": 0.05062,
+        "ask_vwap": 0.046809,
+        "bid_vwap": 0.046705,
         "capital_eur": 20.0,
         "stop_reference": 0.051231,
         "target_reference": 0.208012,
-        "estimated_loss_eur": 0.108260114185466,
-        "estimated_gain_eur": 60.765954151354705,
-        "reward_risk": 561.2958623639857,
+        "estimated_loss_eur": -1.6497806025060804,
+        "estimated_gain_eur": 67.90408468873329,
+        "reward_risk": null,
         "flags": [
           "levels_not_ordered_around_book",
           "stop_distance_below_one_4h_ATR",
-          "spread_too_wide"
+          "loss_limit",
+          "reward_risk_below_2"
         ]
       }
     },
     {
       "market": "USDC-EUR",
-      "last": 0.9294,
-      "ticker_utc": "2026-12-16T01:17:37.839000+00:00",
-      "change_24h_pct": -0.19329896907216426,
-      "volume_24h_eur": 2418193.721634466,
+      "last": 0.9306,
+      "ticker_utc": "2026-12-16T03:12:42.881000+00:00",
+      "change_24h_pct": -0.07516374959734007,
+      "volume_24h_eur": 2365031.2662194883,
       "flags": [
         "stablecoin",
         "reward_risk_below_2"
@@ -448,19 +458,19 @@
       "trend_4h": true,
       "volume_ratio_4h": 0.883386309948421,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 0.9294,
-        "bid_vwap": 0.9292,
+        "ask_vwap": 0.9308,
+        "bid_vwap": 0.9306999999999999,
         "capital_eur": 20.0,
         "stop_reference": 0.927,
         "target_reference": 0.9325,
-        "estimated_loss_eur": 0.2699995265172781,
-        "estimated_gain_eur": -0.1529391137835674,
-        "reward_risk": -0.5664421554968184,
+        "estimated_loss_eur": 0.2996750751452062,
+        "estimated_gain_eur": -0.18279073093085785,
+        "reward_risk": -0.6099630769835878,
         "flags": [
           "reward_risk_below_2"
         ]
@@ -468,10 +478,10 @@
     },
     {
       "market": "SUI-EUR",
-      "last": 0.49336,
-      "ticker_utc": "2026-12-16T01:17:38.268000+00:00",
-      "change_24h_pct": -3.42181504972201,
-      "volume_24h_eur": 2205387.4262282727,
+      "last": 0.49915,
+      "ticker_utc": "2026-12-16T03:12:43.271000+00:00",
+      "change_24h_pct": -1.6239973196160773,
+      "volume_24h_eur": 2241091.735668828,
       "flags": [
         "trend_not_aligned",
         "stop_distance_below_one_4h_ATR"
@@ -482,19 +492,19 @@
       "trend_4h": false,
       "volume_ratio_4h": 1.7949581692657826,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 0.49314,
-        "bid_vwap": 0.49309,
+        "ask_vwap": 0.49916000000000005,
+        "bid_vwap": 0.49903,
         "capital_eur": 20.0,
         "stop_reference": 0.49195,
         "target_reference": 0.54892,
-        "estimated_loss_eur": 0.2666525016976635,
-        "estimated_gain_eur": 2.018556984994646,
-        "reward_risk": 7.569990801298877,
+        "estimated_loss_eur": 0.5046418276448179,
+        "estimated_gain_eur": 1.7530074356524175,
+        "reward_risk": 3.4737656286514498,
         "flags": [
           "stop_distance_below_one_4h_ATR"
         ]
@@ -502,10 +512,10 @@
     },
     {
       "market": "PEPE-EUR",
-      "last": 3.2224e-06,
-      "ticker_utc": "2026-12-16T01:17:40.618000+00:00",
-      "change_24h_pct": -0.4571852217966188,
-      "volume_24h_eur": 1957239.4055929952,
+      "last": 3.263e-06,
+      "ticker_utc": "2026-12-16T03:12:40.688000+00:00",
+      "change_24h_pct": 0.2119099536254998,
+      "volume_24h_eur": 1805714.4418584632,
       "flags": [
         "trend_not_aligned",
         "reward_risk_below_2"
@@ -516,19 +526,19 @@
       "trend_4h": false,
       "volume_ratio_4h": 1.0141684380905265,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 3.2337e-06,
-        "bid_vwap": 3.2321000000000004e-06,
+        "ask_vwap": 3.2613000000000004e-06,
+        "bid_vwap": 3.2601e-06,
         "capital_eur": 20.0,
         "stop_reference": 3.1414e-06,
         "target_reference": 3.4369e-06,
-        "estimated_loss_eur": 0.7835330890850898,
-        "estimated_gain_eur": 1.0240896180440089,
-        "reward_risk": 1.3070151501065645,
+        "estimated_loss_eur": 0.9461597982934613,
+        "estimated_gain_eur": 0.8461652095388068,
+        "reward_risk": 0.894315327141346,
         "flags": [
           "reward_risk_below_2"
         ]
@@ -536,10 +546,10 @@
     },
     {
       "market": "ALGO-EUR",
-      "last": 0.091614,
-      "ticker_utc": "2026-12-16T01:17:40.593000+00:00",
-      "change_24h_pct": 7.159650497701575,
-      "volume_24h_eur": 1779176.886429457,
+      "last": 0.092108,
+      "ticker_utc": "2026-12-16T03:12:40.525000+00:00",
+      "change_24h_pct": 7.232001490174156,
+      "volume_24h_eur": 1770206.1178319491,
       "flags": [
         "trend_not_aligned",
         "loss_limit",
@@ -551,19 +561,19 @@
       "trend_4h": false,
       "volume_ratio_4h": 1.0659813136464988,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 0.091545,
-        "bid_vwap": 0.091492,
+        "ask_vwap": 0.092191,
+        "bid_vwap": 0.092097,
         "capital_eur": 20.0,
         "stop_reference": 0.083283,
         "target_reference": 0.094613,
-        "estimated_loss_eur": 2.0041749888912577,
-        "estimated_gain_eur": 0.44401608702893824,
-        "reward_risk": 0.2215455683710409,
+        "estimated_loss_eur": 2.1302751825888677,
+        "estimated_gain_eur": 0.3007609494100798,
+        "reward_risk": 0.14118408357204484,
         "flags": [
           "loss_limit",
           "reward_risk_below_2"
@@ -571,44 +581,14 @@
       }
     },
     {
-      "market": "QNT-EUR",
-      "last": 105.303,
-      "ticker_utc": "2026-12-16T01:17:38.268000+00:00",
-      "change_24h_pct": 2.9968994219427003,
-      "volume_24h_eur": 1451713.3988593682,
-      "flags": [
-        "trend_not_aligned"
-      ],
-      "atr_4h_pct": 3.1251178438655804,
-      "rsi_4h": 44.57845193694558,
-      "trend_daily": false,
-      "trend_4h": false,
-      "volume_ratio_4h": 0.256065814657174,
-      "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
-        "4h": "2026-12-16T00:00:00+00:00",
-        "1d": "2026-12-16T00:00:00+00:00"
-      },
-      "range_scenario": {
-        "ask_vwap": 105.755,
-        "bid_vwap": 105.669,
-        "capital_eur": 20.0,
-        "stop_reference": 102.128,
-        "target_reference": 123.382,
-        "estimated_loss_eur": 0.8973355466483071,
-        "estimated_gain_eur": 3.0781464983495077,
-        "reward_risk": 3.4303182458857013,
-        "flags": []
-      }
-    },
-    {
       "market": "LINK-EUR",
-      "last": 6.4502,
-      "ticker_utc": "2026-12-16T01:17:38.993000+00:00",
-      "change_24h_pct": 0.8963068404010732,
-      "volume_24h_eur": 1442065.8914003388,
+      "last": 6.557,
+      "ticker_utc": "2026-12-16T03:12:38.998000+00:00",
+      "change_24h_pct": 2.8097463075041684,
+      "volume_24h_eur": 1433378.9680243284,
       "flags": [
         "trend_not_aligned",
+        "loss_limit",
         "reward_risk_below_2"
       ],
       "atr_4h_pct": 2.3845209644244676,
@@ -617,30 +597,31 @@
       "trend_4h": false,
       "volume_ratio_4h": 1.788411457938592,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 6.448,
-        "bid_vwap": 6.446299999999999,
+        "ask_vwap": 6.5605,
+        "bid_vwap": 6.557499999999999,
         "capital_eur": 20.0,
         "stop_reference": 6.28,
         "target_reference": 6.8128,
-        "estimated_loss_eur": 0.7343065955668919,
-        "estimated_gain_eur": 0.9002095582359644,
-        "reward_risk": 1.2259314619678634,
+        "estimated_loss_eur": 1.0646763094604559,
+        "estimated_gain_eur": 0.5418110253037902,
+        "reward_risk": 0.5088974183884704,
         "flags": [
+          "loss_limit",
           "reward_risk_below_2"
         ]
       }
     },
     {
       "market": "ENA-EUR",
-      "last": 0.08938,
-      "ticker_utc": "2026-12-16T01:17:37.018000+00:00",
-      "change_24h_pct": -3.0690814445287873,
-      "volume_24h_eur": 1346140.7406979026,
+      "last": 0.08988,
+      "ticker_utc": "2026-12-16T03:12:42.008000+00:00",
+      "change_24h_pct": -3.1047865459249646,
+      "volume_24h_eur": 1363733.365304123,
       "flags": [
         "trend_not_aligned",
         "stop_distance_below_one_4h_ATR"
@@ -651,19 +632,19 @@
       "trend_4h": false,
       "volume_ratio_4h": 1.7798979741337062,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 0.08944,
-        "bid_vwap": 0.0894,
+        "ask_vwap": 0.08997,
+        "bid_vwap": 0.08993,
         "capital_eur": 20.0,
         "stop_reference": 0.08927,
         "target_reference": 0.10043,
-        "estimated_loss_eur": 0.2565168283861432,
-        "estimated_gain_eur": 2.211695025486499,
-        "reward_risk": 8.622027020220138,
+        "estimated_loss_eur": 0.37282277571253175,
+        "estimated_gain_eur": 2.080849206174417,
+        "reward_risk": 5.58133607099925,
         "flags": [
           "stop_distance_below_one_4h_ATR"
         ]
@@ -671,10 +652,10 @@
     },
     {
       "market": "STRK-EUR",
-      "last": 0.04027,
-      "ticker_utc": "2026-12-16T01:17:36.443000+00:00",
-      "change_24h_pct": 4.097195295334122,
-      "volume_24h_eur": 1269566.9429887387,
+      "last": 0.041131,
+      "ticker_utc": "2026-12-16T03:12:41.469000+00:00",
+      "change_24h_pct": 12.306138051550896,
+      "volume_24h_eur": 1314473.6955679792,
       "flags": [
         "trend_not_aligned",
         "atr_above_screen_limit",
@@ -687,19 +668,19 @@
       "trend_4h": false,
       "volume_ratio_4h": 1.4113511891913586,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 0.040127,
-        "bid_vwap": 0.040088,
+        "ask_vwap": 0.041042,
+        "bid_vwap": 0.040997,
         "capital_eur": 20.0,
         "stop_reference": 0.033657,
         "target_reference": 0.046649,
-        "estimated_loss_eur": 3.4083819863055176,
-        "estimated_gain_eur": 2.9961787658090167,
-        "reward_risk": 0.8790619061617255,
+        "estimated_loss_eur": 3.7782794202154193,
+        "estimated_gain_eur": 2.4834965483070626,
+        "reward_risk": 0.6573088626053669,
         "flags": [
           "loss_limit",
           "reward_risk_below_2"
@@ -707,11 +688,62 @@
       }
     },
     {
+      "market": "FRAX-EUR",
+      "last": 0.29898,
+      "ticker_utc": "2026-12-16T03:12:41.989000+00:00",
+      "change_24h_pct": 91.88755535588217,
+      "volume_24h_eur": 1206869.3803026185,
+      "flags": [
+        "incomplete_indicators_or_book"
+      ]
+    },
+    {
+      "market": "QNT-EUR",
+      "last": 106.295,
+      "ticker_utc": "2026-12-16T03:12:43.271000+00:00",
+      "change_24h_pct": 1.7771139133848646,
+      "volume_24h_eur": 1162669.5374937935,
+      "flags": [
+        "trend_not_aligned"
+      ],
+      "atr_4h_pct": 3.1251178438655804,
+      "rsi_4h": 44.57845193694558,
+      "trend_daily": false,
+      "trend_4h": false,
+      "volume_ratio_4h": 0.256065814657174,
+      "last_closed_utc": {
+        "1h": "2026-12-16T03:00:00+00:00",
+        "4h": "2026-12-16T00:00:00+00:00",
+        "1d": "2026-12-16T00:00:00+00:00"
+      },
+      "range_scenario": {
+        "ask_vwap": 106.14800000000001,
+        "bid_vwap": 106.065,
+        "capital_eur": 20.0,
+        "stop_reference": 102.128,
+        "target_reference": 123.382,
+        "estimated_loss_eur": 0.968060827672609,
+        "estimated_gain_eur": 2.99270248080936,
+        "reward_risk": 3.0914405327239103,
+        "flags": []
+      }
+    },
+    {
+      "market": "GEN-EUR",
+      "last": 0.02488,
+      "ticker_utc": "2026-12-16T03:12:41.582000+00:00",
+      "change_24h_pct": 13.090909090909086,
+      "volume_24h_eur": 1112604.5056872899,
+      "flags": [
+        "incomplete_indicators_or_book"
+      ]
+    },
+    {
       "market": "ICNT-EUR",
-      "last": 0.41313,
-      "ticker_utc": "2026-12-16T01:17:37.615000+00:00",
-      "change_24h_pct": 1.249908094993013,
-      "volume_24h_eur": 1169459.7006941924,
+      "last": 0.41971,
+      "ticker_utc": "2026-12-16T03:12:42.655000+00:00",
+      "change_24h_pct": 1.2178652389909894,
+      "volume_24h_eur": 1106149.122633592,
       "flags": [
         "atr_above_screen_limit",
         "loss_limit",
@@ -723,55 +755,19 @@
       "trend_4h": true,
       "volume_ratio_4h": 0.1038648521802077,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 0.4147829997819736,
-        "bid_vwap": 0.4136146687349107,
+        "ask_vwap": 0.42049000000000003,
+        "bid_vwap": 0.41992,
         "capital_eur": 20.0,
         "stop_reference": 0.2288,
         "target_reference": 0.43739,
-        "estimated_loss_eur": 9.088483804015159,
-        "estimated_gain_eur": 0.8592135881197969,
-        "reward_risk": 0.09453871587912265,
-        "flags": [
-          "loss_limit",
-          "reward_risk_below_2"
-        ]
-      }
-    },
-    {
-      "market": "TRUMP-EUR",
-      "last": 0.7143,
-      "ticker_utc": "2026-12-16T01:17:37.889000+00:00",
-      "change_24h_pct": 5.152362726335946,
-      "volume_24h_eur": 1071735.4918077218,
-      "flags": [
-        "trend_not_aligned",
-        "loss_limit",
-        "reward_risk_below_2"
-      ],
-      "atr_4h_pct": 3.658284035560269,
-      "rsi_4h": 52.401936377765644,
-      "trend_daily": false,
-      "trend_4h": false,
-      "volume_ratio_4h": 1.0263920644841071,
-      "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
-        "4h": "2026-12-16T00:00:00+00:00",
-        "1d": "2026-12-16T00:00:00+00:00"
-      },
-      "range_scenario": {
-        "ask_vwap": 0.7135,
-        "bid_vwap": 0.7128999999999999,
-        "capital_eur": 20.0,
-        "stop_reference": 0.6656,
-        "target_reference": 0.7978,
-        "estimated_loss_eur": 1.54689871464792,
-        "estimated_gain_eur": 2.1182154529054777,
-        "reward_risk": 1.3693304111301117,
+        "estimated_loss_eur": 9.236577754666744,
+        "estimated_gain_eur": 0.5761068876150048,
+        "reward_risk": 0.062372331280806804,
         "flags": [
           "loss_limit",
           "reward_risk_below_2"
@@ -780,12 +776,13 @@
     },
     {
       "market": "LTC-EUR",
-      "last": 37.729,
-      "ticker_utc": "2026-12-16T01:17:39.240000+00:00",
-      "change_24h_pct": 1.7941938268940083,
-      "volume_24h_eur": 1033278.383732143,
+      "last": 39.222,
+      "ticker_utc": "2026-12-16T03:12:39.149000+00:00",
+      "change_24h_pct": 6.770110249081274,
+      "volume_24h_eur": 1104320.4247739823,
       "flags": [
         "trend_not_aligned",
+        "levels_not_ordered_around_book",
         "loss_limit",
         "reward_risk_below_2"
       ],
@@ -795,44 +792,35 @@
       "trend_4h": true,
       "volume_ratio_4h": 1.560288778320025,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 37.832,
-        "bid_vwap": 37.811,
+        "ask_vwap": 39.205,
+        "bid_vwap": 39.188,
         "capital_eur": 20.0,
         "stop_reference": 35.795,
         "target_reference": 38.077,
-        "estimated_loss_eur": 1.2839974617310226,
-        "estimated_gain_eur": -0.09081635285185641,
-        "reward_risk": -0.07072938659039267,
+        "estimated_loss_eur": 1.939451395796656,
+        "estimated_gain_eur": -0.7880567341178804,
+        "reward_risk": -0.4063297156225848,
         "flags": [
+          "levels_not_ordered_around_book",
           "loss_limit",
           "reward_risk_below_2"
         ]
       }
     },
     {
-      "market": "FRAX-EUR",
-      "last": 0.30176,
-      "ticker_utc": "2026-12-16T01:17:36.932000+00:00",
-      "change_24h_pct": 96.07537361923323,
-      "volume_24h_eur": 992101.7412741212,
-      "flags": [
-        "incomplete_indicators_or_book"
-      ]
-    },
-    {
       "market": "DOT-EUR",
-      "last": 0.4996,
-      "ticker_utc": "2026-12-16T01:17:37.714000+00:00",
-      "change_24h_pct": 0.20056157240273542,
-      "volume_24h_eur": 929442.5541363038,
+      "last": 0.5133,
+      "ticker_utc": "2026-12-16T03:12:42.744000+00:00",
+      "change_24h_pct": 2.373354607100131,
+      "volume_24h_eur": 953229.4568192434,
       "flags": [
         "trend_not_aligned",
-        "stop_distance_below_one_4h_ATR",
+        "loss_limit",
         "reward_risk_below_2"
       ],
       "atr_4h_pct": 2.534614067544459,
@@ -841,41 +829,41 @@
       "trend_4h": false,
       "volume_ratio_4h": 1.6261040976270824,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 0.4996,
-        "bid_vwap": 0.4991999999999999,
+        "ask_vwap": 0.5131,
+        "bid_vwap": 0.5127,
         "capital_eur": 20.0,
         "stop_reference": 0.4899,
         "target_reference": 0.533,
-        "estimated_loss_eur": 0.6029788461127801,
-        "estimated_gain_eur": 1.1035155644455799,
-        "reward_risk": 1.8301065975358948,
+        "estimated_loss_eur": 1.11332728808798,
+        "estimated_gain_eur": 0.5482681270649294,
+        "reward_risk": 0.49245907553970136,
         "flags": [
-          "stop_distance_below_one_4h_ATR",
+          "loss_limit",
           "reward_risk_below_2"
         ]
       }
     },
     {
       "market": "ARK-EUR",
-      "last": 0.11628,
-      "ticker_utc": "2026-12-16T01:17:36.592000+00:00",
-      "change_24h_pct": 17.12328767123288,
-      "volume_24h_eur": 824276.1741454534,
+      "last": 0.11632,
+      "ticker_utc": "2026-12-16T03:12:41.593000+00:00",
+      "change_24h_pct": 16.82233604499348,
+      "volume_24h_eur": 826323.6871980047,
       "flags": [
         "incomplete_indicators_or_book"
       ]
     },
     {
       "market": "KAIA-EUR",
-      "last": 0.026165,
-      "ticker_utc": "2026-12-16T01:17:38.427000+00:00",
-      "change_24h_pct": 8.67669048014621,
-      "volume_24h_eur": 746205.2701563644,
+      "last": 0.02652,
+      "ticker_utc": "2026-12-16T03:12:43.364000+00:00",
+      "change_24h_pct": 11.54574132492112,
+      "volume_24h_eur": 761444.5299176639,
       "flags": [
         "trend_not_aligned",
         "loss_limit",
@@ -887,19 +875,19 @@
       "trend_4h": true,
       "volume_ratio_4h": 0.8075017714527901,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 0.026169,
-        "bid_vwap": 0.026123,
+        "ask_vwap": 0.026598,
+        "bid_vwap": 0.026558999999999996,
         "capital_eur": 20.0,
         "stop_reference": 0.021954,
         "target_reference": 0.028362,
-        "estimated_loss_eur": 3.405026533862813,
-        "estimated_gain_eur": 1.4387645734983536,
-        "reward_risk": 0.42254136911707274,
+        "estimated_loss_eur": 3.6726873962198603,
+        "estimated_gain_eur": 1.0929780481193525,
+        "reward_risk": 0.29759626404477224,
         "flags": [
           "loss_limit",
           "reward_risk_below_2"
@@ -908,12 +896,13 @@
     },
     {
       "market": "VVV-EUR",
-      "last": 21.2315,
-      "ticker_utc": "2026-12-16T01:17:38.829000+00:00",
-      "change_24h_pct": 8.687750839544584,
-      "volume_24h_eur": 587110.1101993524,
+      "last": 22.2352,
+      "ticker_utc": "2026-12-16T03:12:38.811000+00:00",
+      "change_24h_pct": 12.543971979409708,
+      "volume_24h_eur": 649348.5707267958,
       "flags": [
         "trend_not_aligned",
+        "levels_not_ordered_around_book",
         "loss_limit",
         "reward_risk_below_2"
       ],
@@ -923,20 +912,21 @@
       "trend_4h": false,
       "volume_ratio_4h": 2.352002650236071,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 21.2725,
-        "bid_vwap": 21.2549,
+        "ask_vwap": 22.2516,
+        "bid_vwap": 22.2254,
         "capital_eur": 20.0,
         "stop_reference": 19.019,
         "target_reference": 22.2391,
-        "estimated_loss_eur": 2.3144253481007198,
-        "estimated_gain_eur": 0.6799128892714279,
-        "reward_risk": 0.29377179515830265,
+        "estimated_loss_eur": 3.0926141588682405,
+        "estimated_gain_eur": -0.230030787133213,
+        "reward_risk": -0.07438069391022709,
         "flags": [
+          "levels_not_ordered_around_book",
           "loss_limit",
           "reward_risk_below_2"
         ]
@@ -944,10 +934,10 @@
     },
     {
       "market": "BNB-EUR",
-      "last": 399.8,
-      "ticker_utc": "2026-12-16T01:17:40.439000+00:00",
-      "change_24h_pct": -1.395945346026728,
-      "volume_24h_eur": 500931.3595070635,
+      "last": 404.01,
+      "ticker_utc": "2026-12-16T03:12:40.472000+00:00",
+      "change_24h_pct": -0.2271997629219924,
+      "volume_24h_eur": 501471.5911282504,
       "flags": [
         "trend_not_aligned",
         "reward_risk_below_2"
@@ -958,19 +948,19 @@
       "trend_4h": false,
       "volume_ratio_4h": 1.2839604016408592,
       "last_closed_utc": {
-        "1h": "2026-12-16T01:00:00+00:00",
+        "1h": "2026-12-16T03:00:00+00:00",
         "4h": "2026-12-16T00:00:00+00:00",
         "1d": "2026-12-16T00:00:00+00:00"
       },
       "range_scenario": {
-        "ask_vwap": 399.57,
-        "bid_vwap": 399.4,
+        "ask_vwap": 404.32,
+        "bid_vwap": 404.15000000000003,
         "capital_eur": 20.0,
         "stop_reference": 389.0,
         "target_reference": 425.93,
-        "estimated_loss_eur": 0.7421962180505481,
-        "estimated_gain_eur": 1.086057493176682,
-        "reward_risk": 1.4633023811807067,
+        "estimated_loss_eur": 0.9684392136091695,
+        "estimated_gain_eur": 0.8383359530782712,
+        "reward_risk": 0.8656567612064874,
         "flags": [
           "reward_risk_below_2"
         ]
@@ -978,50 +968,40 @@
     },
     {
       "market": "LUMIA-EUR",
-      "last": 0.041258,
-      "ticker_utc": "2026-12-16T01:17:36.302000+00:00",
-      "change_24h_pct": 23.961181383889674,
-      "volume_24h_eur": 475214.87668947934,
+      "last": 0.042471,
+      "ticker_utc": "2026-12-16T03:12:41.289000+00:00",
+      "change_24h_pct": 25.501610472503767,
+      "volume_24h_eur": 491502.050155794,
+      "flags": [
+        "incomplete_indicators_or_book"
+      ]
+    },
+    {
+      "market": "FARTCOIN-EUR",
+      "last": 0.05725,
+      "ticker_utc": "2026-12-16T03:12:38.706000+00:00",
+      "change_24h_pct": 14.066547120940442,
+      "volume_24h_eur": 457498.2598216343,
       "flags": [
         "incomplete_indicators_or_book"
       ]
     },
     {
       "market": "VTHO-EUR",
-      "last": 0.00032847,
-      "ticker_utc": "2026-12-16T01:17:37.911000+00:00",
-      "change_24h_pct": 11.614393965136415,
-      "volume_24h_eur": 314590.1754696567,
+      "last": 0.00035344,
+      "ticker_utc": "2026-12-16T03:12:43.045000+00:00",
+      "change_24h_pct": 20.02580908072129,
+      "volume_24h_eur": 450888.61773434706,
       "flags": [
         "incomplete_indicators_or_book"
       ]
     },
     {
       "market": "S-EUR",
-      "last": 0.023658,
-      "ticker_utc": "2026-12-16T01:17:39.157000+00:00",
-      "change_24h_pct": 9.996280453784646,
-      "volume_24h_eur": 311098.3636717489,
-      "flags": [
-        "incomplete_indicators_or_book"
-      ]
-    },
-    {
-      "market": "MEME-EUR",
-      "last": 0.00032839,
-      "ticker_utc": "2026-12-16T01:17:39.200000+00:00",
-      "change_24h_pct": 11.613758412072617,
-      "volume_24h_eur": 296176.5341891367,
-      "flags": [
-        "incomplete_indicators_or_book"
-      ]
-    },
-    {
-      "market": "DRV-EUR",
-      "last": 0.29419,
-      "ticker_utc": "2026-12-16T01:17:35.745000+00:00",
-      "change_24h_pct": 11.124121779859507,
-      "volume_24h_eur": 267880.3417295739,
+      "last": 0.024369,
+      "ticker_utc": "2026-12-16T03:12:39.143000+00:00",
+      "change_24h_pct": 13.060220840679214,
+      "volume_24h_eur": 337854.31738180143,
       "flags": [
         "incomplete_indicators_or_book"
       ]
