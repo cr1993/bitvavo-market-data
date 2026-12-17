@@ -1,1 +1,5 @@
-{"request_id":"review-live-20261217T150011Z","requested_utc":"2026-12-17T15:00:11Z","purpose":"public EUR quote refresh"}
+{
+  "request_id": "market-review-20261217T150038Z",
+  "requested_utc": "2026-12-17T15:00:38Z",
+  "purpose": "public EUR quote refresh"
+}
