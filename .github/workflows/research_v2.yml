@@ -1,10 +1,6 @@
 name: Walk-forward research v2
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'research_v2.py'
 permissions:
   contents: write
 concurrency:

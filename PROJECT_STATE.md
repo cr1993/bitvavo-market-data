@@ -16,3 +16,9 @@ Fecha de documentación: 2026-12-16.
 - Actualización v1.2: colector rápido independiente live_quotes.py y .github/workflows/live_quotes.yml, activado por commit en live_request.json. Devuelve live_quotes.json. Primera prueba real exitosa el 2026-12-16T02:10:14.435Z: 417 pares válidos, dos incidencias, lista completa. No se garantiza latencia de GitHub Actions; verificar coincidencia y antigüedad en cada consulta. El escaneo completo existente se activa mediante market_request.json y escribe operational_latest.json. La afirmación previa de que no había vía bajo demanda queda corregida: sí existe vía mediante commits, aunque no hay acción directa workflow_dispatch en el conector.
 
 - Automatizaciones sincronizadas el 2026-12-16 con protocolo v1.2: vigilancia condicional cada 4 h e informe diario 08:00 Europe/Berlin; ambas activas tras verificación. Solo archivos activadores autorizados. No había registro visible de la revisión prevista a las 04:00. Próxima ejecución prevista a las 08:00; funcionamiento efectivo pendiente de comprobar mediante historial y resultados, sin garantía de puntualidad.
+
+## 2026-12-17 — Proyecto suspendido a petición del usuario
+- Se desactivaron las dos tareas de ChatGPT (vigilancia e informe diario).
+- Se retiran los disparadores automáticos de GitHub Actions (horarios y push); los workflows quedan únicamente para ejecución manual explícita, sin borrar código ni históricos.
+- Se suspende toda revisión y recomendación operativa automatizada, incluida la investigación prospectiva y el paper trading. No reactivar sin autorización del usuario.
+- Sin acceso a la cuenta Bitvavo: no se modifican órdenes, posiciones ni fondos.

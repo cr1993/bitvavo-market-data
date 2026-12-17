@@ -23,3 +23,9 @@
 - Se autoriza en ambas exclusivamente la modificación de los archivos activadores live_request.json y, si corresponde, market_request.json. Verificar identidad y cotizaciones nuevas con antigüedad <=60 s al validar; no sustituir por snapshots históricos.
 - Se refuerza el control de libro reciente (<=60 s para entradas) y la notificación de incidencias técnicas relevantes, sin alertas rutinarias de ausencia de oportunidad en vigilancia condicional.
 - Tras actualizar, las dos tareas constaban activas y con próxima revisión prevista a las 08:00; la revisión previa de las 04:00 no tenía registro visible. La configuración guardada no demuestra ejecución ni entrega futura. Pendiente comprobar un resultado programado válido.
+
+## 2026-12-17 — Proyecto suspendido a petición del usuario
+- Se desactivaron las dos tareas de ChatGPT (vigilancia e informe diario).
+- Se retiran los disparadores automáticos de GitHub Actions (horarios y push); los workflows quedan únicamente para ejecución manual explícita, sin borrar código ni históricos.
+- Se suspende toda revisión y recomendación operativa automatizada, incluida la investigación prospectiva y el paper trading. No reactivar sin autorización del usuario.
+- Sin acceso a la cuenta Bitvavo: no se modifican órdenes, posiciones ni fondos.

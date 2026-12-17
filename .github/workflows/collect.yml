@@ -1,14 +1,6 @@
 name: Bitvavo public market data
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '37 * * * *'
-  push:
-    branches: [main]
-    paths:
-      - 'market_request.json'
-      - 'operational_scan.py'
-      - '.github/workflows/collect.yml'
 permissions:
   contents: write
 concurrency:

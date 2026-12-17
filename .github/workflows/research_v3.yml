@@ -1,12 +1,6 @@
 name: V3 research and prospective paper trading
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '12 * * * *'
-  push:
-    branches: [main]
-    paths:
-      - 'research_v3.py'
 permissions:
   contents: write
 concurrency:

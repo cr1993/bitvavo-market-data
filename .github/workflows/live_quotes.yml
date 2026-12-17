@@ -1,10 +1,6 @@
 name: Bitvavo fresh quotes on demand
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'live_request.json'
-      - '.github/workflows/live_quotes.yml'
+  workflow_dispatch:
 permissions:
   contents: write
 concurrency:
