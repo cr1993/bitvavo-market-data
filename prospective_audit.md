@@ -1,6 +1,6 @@
 # Prospective V3 validation audit
 
-Generated: 2026-12-16T17:26:45.458232+00:00
+Generated: 2026-12-17T13:34:18.440400+00:00
 Fixed review: 2027-06-15T22:45:01.031000+00:00
 Decision: collecting_prospective_evidence
 
@@ -18,7 +18,7 @@ Decision: collecting_prospective_evidence
 | positive_net_after_simulated_costs | no |
 | positive_lower_bounds_both_block_lengths | no |
 
-Checks: {'records': 2, 'expected_completed_hour_slots': 18, 'observed_slots': 1, 'usable_slots': 1, 'usable_coverage': 0.05555555555555555, 'last_check_utc': '2026-12-16T10:11:41.099000+00:00'}
+Checks: {'records': 5, 'expected_completed_hour_slots': 38, 'observed_slots': 4, 'usable_slots': 3, 'usable_coverage': 0.07894736842105263, 'last_check_utc': '2026-12-17T08:22:33.415000+00:00'}
 
 Metrics: {'closed_trades': 0, 'wins': 0, 'losses': 0, 'realized_net_eur': 0, 'profit_factor': None, 'drawdown_eur': 0, 'losses_over_1_eur': 0, 'position_open': False}
 

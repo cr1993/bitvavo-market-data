@@ -1,6 +1,6 @@
 {
   "protocol": "prospective-audit-v1",
-  "evaluated_utc": "2026-12-16T17:26:45.458232+00:00",
+  "evaluated_utc": "2026-12-17T13:34:18.440400+00:00",
   "start_utc": "2026-12-15T22:45:01.031000+00:00",
   "fixed_review_utc": "2027-06-15T22:45:01.031000+00:00",
   "decision": "collecting_prospective_evidence",
@@ -19,12 +19,12 @@
     "positive_lower_bounds_both_block_lengths": false
   },
   "checks": {
-    "records": 2,
-    "expected_completed_hour_slots": 18,
-    "observed_slots": 1,
-    "usable_slots": 1,
-    "usable_coverage": 0.05555555555555555,
-    "last_check_utc": "2026-12-16T10:11:41.099000+00:00"
+    "records": 5,
+    "expected_completed_hour_slots": 38,
+    "observed_slots": 4,
+    "usable_slots": 3,
+    "usable_coverage": 0.07894736842105263,
+    "last_check_utc": "2026-12-17T08:22:33.415000+00:00"
   },
   "metrics": {
     "closed_trades": 0,
